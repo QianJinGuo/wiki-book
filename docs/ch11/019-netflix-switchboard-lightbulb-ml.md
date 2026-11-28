@@ -1,8 +1,6 @@
 # Netflix Switchboard → Lightbulb: 百万请求/秒 ML 模型路由架构演进
 
-> 📊 Level ⭐⭐⭐ | 10.9KB
-
-> 原文存档：[原文存档](https://netflixtechblog.com/state-of-routing-in-model-serving-16e22fe18741?source=rss----2615bd06b42e---4)
+> 📊 Level ⭐⭐⭐ | 14.6KB
 
 > **Core insight**: Netflix ML serving 的核心挑战是区分 model serving（端到端工作流执行）和 model inference（单一 scoring 函数），Switchboard 作为强制入口点处理 1M req/s 的上下文感知路由，但引入单点和延迟问题，最终演化为 Lightbulb（将路由元数据与实际请求路径解耦）+ Envoy 代理。
 
@@ -50,20 +48,27 @@ Data plane 流程：1) Lightbulb 消费包含 use-case 信息的最小请求上�
 
 ## 深度分析
 
-### 1. Switchboard：Netflix 的 LLM 路由层
-Netflix Switchboard 将"选择哪个模型回答这个请求"从人工决策转变为自动化路由——基于请求特征（复杂度、延迟要求、成本预算）动态选择最优模型。
+### 1. 路由决策的位置：集中式代理与元数据服务的权衡
 
-### 2. Lightbulb 模型：请求复杂度的实时评估
-Lightbulb 模型是 Switchboard 的核心创新——在请求执行前评估其复杂度，决定路由到"强模型+高延迟+高成本"还是"弱模型+低延迟+低成本"。这与 `Guide Ai Agents Models Apps Harnesses Mollick` 中"选对模型比选对公司更重要"的论点直接对应。
+Switchboard 与 Lightbulb 的本质分歧不在"要不要路由层"，而在**路由决策发生在请求路径的哪一点**。Switchboard 把决策做在数据路径内部：客户端请求先进入代理层，由它查询 experimentation platform 的 cell allocation、解析规则、选出模型，再把 payload 转发到目标集群。这个设计买到了最强的控制力——作为 mandatory interface 的单一入口点可以统一做上下文富化、client rate limits 和中心化并发管控——但代价是每一次请求（在 1M req/s 量级下）都要为"决策"本身付出 10-20ms 的 serialization-deserialization 税，而且决策组件自身成了全体 ML 体验的共享依赖。Netflix 之所以自建而非复用 AWS API Gateway 或 service mesh proxy，正是因为通用网关没有与 experimentation platform 的一级集成、gRPC 端点暴露和基于丰富领域上下文的定制路由能力。
 
-### 3. 路由准确性的业务影响
-路由错误（简单请求送到强模型=浪费成本，复杂请求送到弱模型=质量下降）的业务影响需要量化——Netflix 的规模下，1% 的路由优化可能节省数百万美元。
+Lightbulb 的解法是把"决策"与"转发"拆开：决策前置为一次轻量的元数据解析，转发交还给已有的 egress 基础设施。这个模式与 [Cursor Router Production Model Routing 2026](https://github.com/QianJinGuo/wiki-public/blob/main/entities/cursor-router-production-model-routing-2026.md) 中"路由器只做元数据判定、请求直连目标"的生产化路径同构——当路由层从数据路径退化为控制路径，延迟与可用性风险同时消失；但系统也失去了在请求路径上"顺手"完成上下文富化的能力，富化职责被迫转移给客户端，这正是权衡的真实形状：没有免费的解耦，只有责任的重新分配。
 
-### 4. 与 OpenAI auto 模式的对比
-OpenAI 的 auto 模式也做模型路由，但规则不透明且偏向成本优化（倾向于选弱模型）。Switchboard 的优势是路由逻辑可定制——你可以根据自己的业务优先级（质量>成本 或 成本>质量）调整路由策略。
+### 2. Envoy 数据平面耦合：header 与 body 的分工
 
-### 5. 模型路由作为 AI 基础设施的新层
-模型路由正在成为 AI 基础设施的标配层——OpenAI 的 Intelligent Prompt Routing、Anthropic 的模型选择建议、自建路由层——核心问题相同：如何在多模型环境中优化成本/质量/延迟。
+Lightbulb 最精妙之处在于它对 Envoy 能力边界的精确认知。Envoy 本就承载 Netflix 全部 egress 通信，具备按配置把请求路由到不同集群（VIP）的能力——它缺的只有两样：做出路由决策所需的上下文信息，以及为 A/B 模型变体向请求注入额外 serving 参数的能力。Lightbulb 恰好只补这两样，其余全部复用。
+
+补法上的不对称值得细看：routingKey 放进 **header**——Envoy 的路由匹配原生作用于 header，判定开销最小；ObjectiveConfig（model id 与请求级配置）由客户端放进 **body**——既避免 header 膨胀，也避免大 payload 在中间层被反序列化再序列化。这实际上重划了职责边界：Lightbulb 负责"请求上下文 → routingKey + ObjectiveConfig"的解析（控制面语义），Envoy 负责"routingKey → 集群 VIP"的映射（数据面转发），客户端负责携带模型执行参数。三层各自只持有自己需要的最小信息——这是把 Switchboard 的"上帝接口"拆解为最小知识协议的教科书案例，也解释了为什么拆分后仍能保住单点集成、model id 抽象与上下文感知路由这三个核心优势。
+
+### 3. 运营失败模式：两代架构的因果链
+
+从 raw 中可以还原一条清晰的失败模式因果链。第一代是 Switchboard 在请求路径上的三个显性病灶：**单点故障**（无意的 bug 或 noisy neighbor 的过量流量可能切断所有 serving host 的访问）、**10-20ms 延迟叠加尾延迟放大**（对延迟敏感的客户端直接造成端侧超时）、**真实流量与 artificial traffic 难以区分**（模型训练数据被污染，tenant 隔离与测试流量隔离需要持续的定制化 MLOps 开销）。Lightbulb 的三个设计选择与之一一对应：把路由服务移出请求路径消灭单点与 fallback 僵化，让 payload 不再穿过路由层消灭序列化成本，按 tenant 隔离路由层消灭错误传播——一个 tenant 的问题请求洪峰不再能级联拖垮其他 use case。
+
+但解耦制造了新的失败模式：Lightbulb 从请求路径消失后，客户端成了路由逻辑的最终执行者，因此 raw 明确把 "Fallback and client-side caching in case of failures" 列入必须保留的关键特性——元数据服务不可用时，客户端必须能凭缓存的 routingKey/ObjectiveConfig 继续服务。这是解耦架构的经典代价：中心化的"宕机"被转换为分布式的"陈旧"（staleness），一致性保证从代理层的强制同步，降级为客户端缓存的新鲜度管理。
+
+### 4. 配置分叉与通用路由问题的收敛
+
+Objective 的规则被拆成 **Model Serving Configuration**（请求时用哪个模型及所需元数据）与 **Routing Rules**（该模型在哪个 VIP）。这次拆分把原本耦合在一套 JavaScript 规则产物里的"选什么"与"在哪"分离为两个可独立演化的配置面：模型迭代不再牵动集群拓扑，集群/VIP 迁移不再牵动研究者——它本质上是把模型生命周期管理与网络拓扑管理解耦成两个正交轴。对比 [Ibm Research Model Routing Optimization 2026](https://github.com/QianJinGuo/wiki-public/blob/main/entities/ibm-research-model-routing-optimization-2026.md) 的多目标路由优化与 [In House Llm Serving At Netflix](https://github.com/QianJinGuo/wiki-public/blob/main/entities/in-house-llm-serving-at-netflix.md) 的自建 serving 栈，行业正在收敛到同一判断：路由基础设施的核心价值是让"模型迭代速度"与"基础设施稳定性"解耦。Netflix 的 Switchboard → Lightbulb 演进为此提供了一个 1M req/s、数百模型类型规模下的完整实证路径。
 
 ## 实践启示
 

@@ -48,10 +48,10 @@
 ### ⭐⭐⭐ 专家（12 篇）
 
 - [004. 个人分身的日常运转：共享仓库 + live 状态 + 四层记忆，与「洗澡时刻」](ch08/004-live)
-- [005. 从多智能体编排到AI自主决策：资损防控体系的架构演进](ch08/005-ai)
-- [006. Scalable voice agent design with Amazon Nova Sonic: multi-agent, tools, and session segmentation](ch08/006-scalable-voice-agent-design-with-amazon-nova-sonic-multi-ag)
-- [007. OpenClaw 多智能体团队搭建实战经验](ch08/007-openclaw)
-- [008. Thousand Token Wood v2: Multi-Model Heterogeneous Agent Council](ch08/008-thousand-token-wood-v2-multi-model-heterogeneous-agent-coun)
+- [005. Thousand Token Wood v2: Multi-Model Heterogeneous Agent Council](ch08/005-thousand-token-wood-v2-multi-model-heterogeneous-agent-coun)
+- [006. 从多智能体编排到AI自主决策：资损防控体系的架构演进](ch08/006-ai)
+- [007. Scalable voice agent design with Amazon Nova Sonic: multi-agent, tools, and session segmentation](ch08/007-scalable-voice-agent-design-with-amazon-nova-sonic-multi-ag)
+- [008. OpenClaw 多智能体团队搭建实战经验](ch08/008-openclaw)
 - [009. 多智能体上下文隔离机制](ch08/009-page-009)
 - [010. Multi-Agent AI Safety Research Funding Call（DeepMind 主导，1000 万美元，四大方向）](ch08/010-multi-agent-ai-safety-research-funding-call-deepmind-1000)
 - [011. 对抗式验证：多 Agent 交叉校验设计哲学](ch08/011-agent)

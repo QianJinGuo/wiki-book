@@ -198,7 +198,7 @@ Agent 方向不是单一岗位。学习前先明确你要同时构建四种能�
 | AgentMemory 源码分析 | [Agentmemory Source Analysis Coding Agent Local Memory](ch06/037-agentmemory-coding-agent.html) | [agentmemory-source-analysis-coding-agent-local-memory.md](https://mp.weixin.qq.com/s/L_wzXQCe3byU93fDAf_Eug) |
 | Claude Code vs OpenClaw Memory | [Claude Code Openclaw Memory Comparison](ch06/023-claude-code-openclaw-memory-comparison.html) | [claude-code-openclaw-memory-comparison.md](https://mp.weixin.qq.com/s/m4wzwXCJoW5Tu4GA5ROodw) |
 | Memory 评测全景 | [Agent Memory Evaluation Landscape Taobao Survey](ch06-memory.html) | [agent-memory-evaluation-landscape-taobao-survey.md](https://mp.weixin.qq.com/s/JZhN6auXKOzEh3OHgkjrdw) |
-| State of Memory in Agent Harness | [State Of Memory In Agent Harness Mem0 2026](ch04/278-state-of-memory-in-agent-harness-mem0-harness.html) | [state-of-memory-in-agent-harness-mem0-2026.md](https://mp.weixin.qq.com/s/2c2MV0b1biv71WdX2gCt_A) |
+| State of Memory in Agent Harness | [State Of Memory In Agent Harness Mem0 2026](ch04/279-state-of-memory-in-agent-harness-mem0-harness.html) | [state-of-memory-in-agent-harness-mem0-2026.md](https://mp.weixin.qq.com/s/2c2MV0b1biv71WdX2gCt_A) |
 ### 4.5 Skill / Tool / MCP 精读清单
 
 | 主题 | entity | raw |
@@ -231,7 +231,7 @@ Agent 方向不是单一岗位。学习前先明确你要同时构建四种能�
 | Data Agent 产品设计 | [Data Agent Product Design](ch04-agent-core.html) | [volcengine-data-agent-product-overview.md](https://www.volcengine.com/docs/85637/1563626?lang=zh) |
 | 智能问数 Agent | [Data Agent Product Design](ch04-agent-core.html) | [volcengine-data-agent-intelligent-query-agent.md](https://www.volcengine.com/docs/85637/1544066?lang=zh) |
 | 营销策略 Agent | [Data Agent Product Design](ch04-agent-core.html) | [volcengine-data-agent-marketing-strategy-agent.md](https://www.volcengine.com/docs/85637/1587862?lang=zh) |
-| TiDB Cloud Agent-native Database | [Tidb Cloud Agent Database](ch11/030-tidb-cloud-agent-native-kimi-k2-6.html) | [kimi-k2-tidb-agent-database-huangdongxu-20260513.md](https://mp.weixin.qq.com/s/XLYWhkjFHxrH2-jb5O1qCQ) |
+| TiDB Cloud Agent-native Database | [Tidb Cloud Agent Database](ch11/032-tidb-cloud-agent-native-kimi-k2-6.html) | [kimi-k2-tidb-agent-database-huangdongxu-20260513.md](https://mp.weixin.qq.com/s/XLYWhkjFHxrH2-jb5O1qCQ) |
 | ClickHouse 大规模摄取 | [Clickhouse Ingestion At Scale An Open Source Zepto Engineering Story](https://github.com/QianJinGuo/wiki-public/blob/main/entities/clickhouse-ingestion-at-scale-an-open-source-zepto-engineering-story.md) | [clickhouse-ingestion-at-scale-an-open-source-zepto-engineering-story.md](https://blog.zepto.com/clickhouse-ingestion-at-scale-an-open-source-zepto-engineering-story-7f57309e2175) |
 | Kafka × Iceberg 零 ETL | [Aliyun Kafka Iceberg Zero Etl Architecture Subtraction 2026 06 18](ch12-security.html) | [aliyun-kafka-iceberg-zero-etl-architecture-subtraction-2026-06-18.md](https://mp.weixin.qq.com/s/7wg1gUZZg08OoozBMebcHg) |
 
@@ -330,8 +330,8 @@ Agent 方向不是单一岗位。学习前先明确你要同时构建四种能�
 |---|---|---|
 | Firecracker + Bedrock AgentCore 多租户 | [Firecracker Bedrock Agentcore Multi Tenant](ch11/168-firecracker-microvm-bedrock-agentcore-ai-agent.html) | [firecracker-bedrock-agentcore-multi-tenant.md](https://aws.amazon.com/cn/blogs/china/5-self-healing-cost-based-on-firecracker-microvm-bedrock-agentcore/) |
 | OpenClaw 迁移 AgentCore Serverless | [Using Amazon Bedrock Agentcore Openclaw Multi 2](ch11/169-aws-openclaw-amazon-bedrock-agentcore-serverless.html) | [using-amazon-bedrock-agentcore-openclaw-multi-2.md](https://aws.amazon.com/cn/blogs/china/using-amazon-bedrock-agentcore-openclaw-multi-2/) |
-| OpenClaw on Kubernetes | [Build Multi Tenant Ai Agent On Eks Graviton Openclaw K8S Practice](ch11/037-amazon-eks-graviton-ai-agent-openclaw-on-kubernetes.html) | 先读实体页：`docs/ch11/049-amazon-eks-graviton-ai-agent-openclaw-on-kubernetes.md` |
-| LiteLLM 成本治理 | [Litellm Amazon Bedrock Cost Control Four Layer](ch11/132-litellm-amazon-bedrock.html) | [通过-litellm-实现-amazon-bedrock-成本管控实时限额多维监控与平台级兜底.md](https://aws.amazon.com/cn/blogs/china/litellm-implement-amazon-bedrock-cost-real-time) |
+| OpenClaw on Kubernetes | [Build Multi Tenant Ai Agent On Eks Graviton Openclaw K8S Practice](ch11/039-amazon-eks-graviton-ai-agent-openclaw-on-kubernetes.html) | 先读实体页：`docs/ch11/049-amazon-eks-graviton-ai-agent-openclaw-on-kubernetes.md` |
+| LiteLLM 成本治理 | [Litellm Amazon Bedrock Cost Control Four Layer](ch11/133-litellm-amazon-bedrock.html) | [通过-litellm-实现-amazon-bedrock-成本管控实时限额多维监控与平台级兜底.md](https://aws.amazon.com/cn/blogs/china/litellm-implement-amazon-bedrock-cost-real-time) |
 | AgentCore 质量优化飞轮 | [Aws Bedrock Agentcore Quality Optimization Flywheel](ch11/090-aws-bedrock-agentcore-quality-optimization-flywheel.html) | [aws-bedrock-agentcore-quality-optimization-flywheel.md](https://aws.amazon.com/blogs/machine-learning/introducing-agent-quality-optimization-in-agentcore-now-in-preview/) |
 | 企业级 OpenClaw 安全部署 | [Enterprise Openclaw Security Deploy Architecture Guide](ch11-infra.html) | 先读实体页：`docs/ch11/085-openclaw-aws.md` |
 
@@ -355,7 +355,7 @@ Agent 方向不是单一岗位。学习前先明确你要同时构建四种能�
 | LoongSuite GenAI 可观测语义规范 | [阿里巴巴蚂蚁 Loongsuite Genai 可观测语义规范从统一数据语言到规模化落地](ch09-ai-coding.html) | [阿里巴巴蚂蚁-loongsuite-genai-可观测语义规范从统一数据语言到规模化落地.md](https://mp.weixin.qq.com/s/X6lh1LuOJgbkJQ8t0Zky1g) |
 | Agent-EvalKit | [Agent Evalkit Aws Opensource Cli Agent Eval Toolkit](ch11/126-agent-evalkit-aws-cli-agent.html) | [evaluate-ai-agents-systematically-with-agent-evalkit.md](https://aws.amazon.com/blogs/machine-learning/evaluate-ai-agents-systematically-with-agent-evalkit) |
 | AgentEval YAML | [Agent Eval Wallezhang Yaml Driven Agent Evaluation Framework](ch04/398-agenteval-yaml-agent.html) | 先读实体页：`docs/ch04/141-agenteval-yaml-agent.md` |
-| Claw-SWE-Bench | [Claw Swe Bench Harness Evaluation Benchmark Tokenrhythm](ch09/084-claw-swe-bench-harness-agent.html) | [claw-swe-bench-harness-evaluation-benchmark-tokenrhythm.md](https://mp.weixin.qq.com/s/iCty7MvtQDZzJNhV9nCZIA) |
+| Claw-SWE-Bench | [Claw Swe Bench Harness Evaluation Benchmark Tokenrhythm](ch09/087-claw-swe-bench-harness-agent.html) | [claw-swe-bench-harness-evaluation-benchmark-tokenrhythm.md](https://mp.weixin.qq.com/s/iCty7MvtQDZzJNhV9nCZIA) |
 ### 5.5 专家期系统设计题库
 
 你必须能白板讲清楚以下系统：

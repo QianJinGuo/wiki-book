@@ -40,12 +40,12 @@
 
 ### ⭐⭐⭐ 专家（16 篇）
 
-- [002. Pixelle-Video — 阿里国际 AIDC 开源的全自动视频生成 pipeline 装配工](ch17/002-pixelle-video-aidc-pipeline)
-- [003. How transparent is DiffusionGemma (and why it matters)](ch17/003-how-transparent-is-diffusiongemma-and-why-it-matters)
-- [004. TimeLens2: Generalist Video Temporal Grounding with Multimodal LLMs](ch17/004-timelens2-generalist-video-temporal-grounding-with-multimod)
-- [005. CVPR 2026 Highlight | 清华打破多模态音频生成的「通才困境」：Omni2Sound 音频基础模型开源！](ch17/005-cvpr-2026-highlight-omni2sound)
-- [006. 高德 ABot-Earth 0.5：全球首个 3D 原生城市世界模型（1% 成本 + 千倍提效）](ch17/006-abot-earth-0-5-3d-1)
-- [007. Gemma 4 12B：Google 多模态本地模型 —— 扔掉编码器](ch17/007-gemma-4-12b-google)
+- [002. Gemma 4 12B：Google 多模态本地模型 —— 扔掉编码器](ch17/002-gemma-4-12b-google)
+- [003. Pixelle-Video — 阿里国际 AIDC 开源的全自动视频生成 pipeline 装配工](ch17/003-pixelle-video-aidc-pipeline)
+- [004. How transparent is DiffusionGemma (and why it matters)](ch17/004-how-transparent-is-diffusiongemma-and-why-it-matters)
+- [005. TimeLens2: Generalist Video Temporal Grounding with Multimodal LLMs](ch17/005-timelens2-generalist-video-temporal-grounding-with-multimod)
+- [006. CVPR 2026 Highlight | 清华打破多模态音频生成的「通才困境」：Omni2Sound 音频基础模型开源！](ch17/006-cvpr-2026-highlight-omni2sound)
+- [007. 高德 ABot-Earth 0.5：全球首个 3D 原生城市世界模型（1% 成本 + 千倍提效）](ch17/007-abot-earth-0-5-3d-1)
 - [008. 商汤SenseNova U1深度拆解，原生统一架构终结缝合时代](ch17/008-sensenova-u1)
 - [009. ICRDrag：ECCV 2026 首个上下文区域拖拽图像编辑模型](ch17/009-icrdrag-eccv-2026)
 - [010. Perceptron Mk1 shocks with highly performant video analysis AI model 80-90% cheaper than Anthropic, OpenAI & Google](ch17/010-perceptron-mk1-shocks-with-highly-performant-video-analysis)

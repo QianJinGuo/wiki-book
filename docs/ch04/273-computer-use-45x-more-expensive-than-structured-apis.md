@@ -1,6 +1,6 @@
 # Computer Use 45x More Expensive Than Structured APIs
 
-> 📊 Level ⭐⭐⭐⭐ | 9.8KB
+> 📊 Level ⭐⭐⭐⭐ | 14.2KB
 
 ## 核心要点
 
@@ -87,19 +87,42 @@ Computer Use 的高成本并非没有场景价值 ：
 
 ## 深度分析
 
-本文揭示了 {DOMAIN} 领域的核心发展趋势，对理解技术演进方向具有重要参考价值。
+### 成本结构拆解：45 倍乘积是如何构成的
 
-### 关键洞察
+把同一个 admin panel 任务的成本拆开看，45 倍不是单一因素，而是两个乘数的复合：
 
-1. **核心趋势**：从多个维度的分析可以看出，行业正在经历从传统架构向智能系统的根本性转变
+- **步数乘数 ≈ 6.6 倍**：53 steps vs 8 calls。视觉 Agent 每完成一个业务动作都要走"截图 → 理解 → 定位 → 执行 → 再截图验证"的完整循环，业务意图被 UI 交互粒度稀释成几十个回合；API Agent 一个调用直接对齐一个业务意图。
+- **单位步 token 密度乘数 ≈ 6.9 倍**：551K/53 ≈ 每步约 10.4K tokens，而 12K/8 = 每 call 1.5K tokens。图像编码是主因——一张截图即便压缩后也要消耗数千 token，且每步的截图都是新证据，必须整体进入上下文。
 
-2. **技术驱动因素**：新型 AI 能力的引入正在重新定义产品形态和用户体验
+两者相乘 6.6 × 6.9 ≈ 45.9，与实测的 45 倍几乎吻合。这个分解直接给出降本杠杆的形状：**杠杆必须是乘积式的**。只优化截图压缩（压低密度乘数）而不减少交互步数，最多收回约 6 倍；数量级的差距来自把 53 步折叠回 8 个调用。
 
-3. **商业影响**：这一转变对现有市场格局和竞争态势产生深远影响
+延迟维度被放大得更厉害：约 17 分钟对约 20 秒，相差约 51 倍，超过 token 之比。因为每步之间还夹着 UI 渲染等待与界面稳定时间——这部分墙钟成本不出现在 token 账单上，却直接决定实时场景的可用性上限。Haiku 变体能压到 8 秒/10K tokens，说明密度乘数有模型层面的压缩空间，但步数乘数纹丝不动。
 
-### 与行业整体趋势的关联
+### 为什么"看见"的边际成本无法摊薄
 
-本文与同期发表的 System of Record→Intelligence 等文章共同构成了对 AI Native 时代企业软件演进的系统性分析框架
+"An agent that must see in order to act will always pay for the seeing" 的经济学含义是：视觉感知成本按步线性累积且**不可跨步摊销**。三点结构性原因：
+
+1. **UI 状态是非平稳的**。每一步操作之后界面都会变化，上一步的截图立刻失效，前缀缓存无法复用视觉证据；结构化 API 的请求/响应模式高度可预测，KV cache 命中率天然更高。成本优化的两大抓手（缓存、批处理）在视觉路径上双双失效。
+2. **验证环节让感知费用翻倍**。视觉 Agent 必须再次截图确认操作生效，等于每个动作支付两次"看见"的费用；API 调用的返回码就是零额外成本的验证信号。
+3. **失败重试的代价不对称**。API 失败通常返回结构化错误，重试只是再发一次请求；视觉路径的失败常是"点错元素"这类静默错误，发现它需要回退数步重新观察，浪费是乘法级的。
+
+这解释了为什么 Computer Use 适合当兜底而非默认路径：它的成本曲线对任务复杂度和 UI 不确定性都是超线性的，任务越长、界面越动态，单位产出的成本越失控。
+
+### 混合路由的经济学：API 覆盖率决定成本曲线
+
+分层架构（API 优先、Computer Use 兜底）的总成本不是两者的均值，而是由 **API 覆盖率** 决定的加权值：
+
+- 若 90% 的操作走 API（成本 1x）、10% 降级到视觉路径（45x），加权平均约 5.4x；
+- 覆盖率提到 95%，加权成本降到约 3.2x；
+- 覆盖率 99% 时已接近 1.4x。
+
+曲线的形状说明：**最后几个百分点的覆盖率投资回报率最高**。把一个高频任务从视觉路径迁到 API 封装（包括为它建 [MCP](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/model-context-protocol-mcp.md) Server），省下的不是一次调用，而是该任务全部未来执行量上 44 倍的差额。这把"每任务 API 调用覆盖率"从一个工程整洁度指标升格为平台级成本指标——与正文实践建议中"建设 API 封装工具和 MCP Server、支持 API 优先模板"的方向互为表里。
+
+### 与行业趋势的关联：从 GUI 自动化到契约优先
+
+这条 45 倍曲线是行业向"契约优先"（contract-first）转向的量化注脚。[Tool Use Patterns](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/tool-use-patterns-ai-agents.md) 强调给 Agent 稳定、可枚举、结构化的接口，本质上就是在消灭视觉感知层存在的必要；[Agentic Workflow Patterns](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/agentic-workflow-patterns.md) 的任务分解思路则把"53 步 UI 操作"重组为少量带明确前置条件的 API 编排。
+
+该文经由 TLDR AI newsletter 收录（2026-04-27 发布），源自 Reflex 平台的真实工程评测，与 [Anthropic Computer Use 最佳实践](https://github.com/QianJinGuo/wiki-public/blob/main/entities/anthropic-computer-use-best-practices.md) 构成互补而非对立：后者承认视觉路径在无 API 场景不可替代，主张用截图降采样压低密度乘数；本文数据则表明密度乘数只贡献差距的约六分之一，步数乘数才是主战场。两个结论合起来恰好对应上文乘积式降本的两个杠杆。对 [推理优化](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/inference-optimization.md) 而言这也是一个提醒：Agent 成本优化的最大空间通常在架构层（让 Agent 少走一步），而非模型层（让每一步更便宜）。
 
 ## 实践启示
 

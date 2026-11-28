@@ -1,6 +1,6 @@
 # Thousand Token Wood v2: Multi-Model Heterogeneous Agent Council
 
-> 📊 Level ⭐⭐⭐ | 10.6KB
+> 📊 Level ⭐⭐⭐ | 13.9KB
 
 > 原文存档：[原文存档](https://huggingface.co/blog/build-small-hackathon/thousand-token-wood-sim-v2)
 
@@ -115,6 +115,18 @@ hackathon 原型证明了可行性，但从原型到生产系统需要：持续�
 
 ### 5. 领域特异性 AI 应用的长尾价值
 木材模拟这类领域特异性应用不会登上头条，但对特定行业（林业、建筑）可能有巨大价值。AI 的最大价值可能在长尾领域而非通用场景。
+
+### 6. 异质性即产品：四个实验室的"活的争论"
+v1 用一个 fine-tuned 0.5B 驱动全部 creature，行为像脚本；v2 让 gpt-oss-20b、MiniCPM3-4B、Nemotron-Mini-4B 与自训 Qwen 0.5B 各思考一个角色——不同训练数据与 post-training 带来真实的策略分化（猫头鹰囤积、狐狸投机各有路径），市场因此成为"活的争论"而非可预测剧本。对 agent 系统设计的启示：当参与者多样性本身是产品价值时，模型选型是设计变量而非成本变量——这与 [Multi Agent Collaboration Patterns](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/multi-agent-collaboration-patterns.md) 中"角色分工"的通常做法不同，这里的分工来自模型权重本身的差异。
+
+### 7. 摩擦在服务层，不在模型层
+四个异构模型在同一平台跑通后，作者发现工程摩擦几乎全部集中在 serving 层而非建模层：vLLM 0.22.1 JIT 编译 kernel 需要 nvcc，lean 镜像不带，四个模型以同样方式失败——换 CUDA devel 基础镜像一次修复解锁全部；gpt-oss-20b 的 channel 格式包裹、MiniCPM3 的 trust_remote_code 都是"一行 config"级的 per-model footgun。让异构 council 变得可行的关键原语，是那个宽容的 JSON parse-and-repair 层：所有模型输出都流经这一层，无法 salvage 的直接丢弃，simulation 从不崩溃；建好一次之后，加新模型等于加一条配置项而非重构。
+
+### 8. 秘密信息是防火墙问题，不是提示词问题
+内幕 tip 的真/假标记必须对 creature 不可见——这是安全属性而非 UI 细节。小模型 agent 让这一点格外尖锐：模型能复述的一切就是 prompt 里的全部内容，所以隐藏 flag 必须完全 off-prompt（只存玩家 ledger）、在构造公共事件记录时被 strip、narrator 只总结公共事件；真正的防线是那个每轮扫描全部 creature prompt 中 banned tokens 的测试。这与 [Agent Security Architecture](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/agent-security-architecture.md) 的数据流隔离思路一致：防火墙属于数据流并由测试证明，写进 prompt 的"保密指令"不构成任何防护。
+
+### 9. 有界记忆让小模型"活"起来
+creature 之间及对 Patron 的 signed sentiment 持久关系（你 short 了我的作物、你偿还了贷款、你拉我结盟）产生真实的戏剧性：敌对 creature 拒绝你的贷款并报更差的价，结盟的 creature 停止互相压价、表现得像卡特尔。但 raw history 无限增长会淹没小模型——解法是永远不把历史放进 prompt：模型只看一行 bucketed summary（由 integer sentiment 派生、cap 在最强几个感受），完整 notes 留作 trace 但从不展示；由此产生的行为偏差一半是涌现（summary 引导模型）、一半是机械（强敌对 creature 确定性拒绝），因此可观测、可测试而非凭希望。这印证了 [Agent Memory Architecture](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/agent-memory-architecture.md) 的方向：持久记忆是让 agent 显得"活"的最廉价手段，前提是 prompt 只见有界摘要。
 
 ## 实践启示
 

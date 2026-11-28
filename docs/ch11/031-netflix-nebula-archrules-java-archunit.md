@@ -1,8 +1,6 @@
 # Netflix Nebula ArchRules: 跨越数千个 Java 仓库的 ArchUnit 规模化实践
 
-> 📊 Level ⭐⭐⭐ | 10.3KB
-
-> 原文存档：[原文存档](https://netflixtechblog.com/scaling-archunit-with-nebula-archrules-b4642c464c5a?source=rss----2615bd06b42e---4)
+> 📊 Level ⭐⭐⭐ | 13.0KB
 
 > **Core insight**: Netflix 通过 Nebula ArchRules 插件将单仓库 ArchUnit 规则扩展为跨 polyrepo 的可共享、可版本化规则库——利用 Gradle Module Metadata 的 variant 选择机制，实现"bundled rule libraries"自动检测和执行，无需每个仓库单独配置。
 
@@ -45,20 +43,17 @@ ArchUnit 提供非常具体和详细的失败信息，是自动修复工具的�
 
 ## 深度分析
 
-### 1. ArchRules：架构决策的代码化执行
-Netflix Nebula ArchRules 将架构约束从"文档规范"转化为"可执行规则"——系统自动检测架构违规（如服务间非法依赖、循环引用、API 版本不兼容），而非依赖人工审查。这与"infrastructure as code"的理念一致：架构规则也应是代码，可版本化、可测试、可自动执行。
+### 1. 双插件架构：规则的生产与消费分离
+Nebula ArchRules 把"规则的编写与发布"和"规则的评估与执行"拆成两个独立插件，在构建层面复刻了生产者/消费者解耦。**ArchRules Library Plugin** 管生产侧：为项目新增 `archRules` source set，规则类实现 `ArchRulesService` 接口——它只有单一抽象方法，返回以规则名为键、ArchRule 为值的 Map，这个最小契约把规则定义与执行框架彻底解耦；规则代码与其依赖不进主产物，而是打成带 `arch-rules` classifier 的独立 Jar。**ArchRules Runner Plugin** 管消费侧：为每个 source set 创建独立 configuration，把 `archRules` classpath 与 `runtimeClasspath` 按 `arch-rules` variant 组合，再用 classpath 隔离的 Gradle work action 评估规则，违规结果以二进制序列化落盘供报告层消费。规则由此成为可版本化、经正常依赖解析分发的 artifact，而非各仓库复制粘贴的测试代码——这正是 ArchUnit 原生局限（设计为单仓库 JUnit 套件使用）被补齐的部分。
 
-### 2. 架构治理的规模化需求
-Netflix 数百个微服务的架构治理不可能靠人工——ArchRules 解决的是"规模×变化率"的组合问题：服务多、变化快、依赖复杂，人工审查既慢又不可靠。自动化的架构治理是微服务规模化的必要条件。
+### 2. 规则即依赖：variant 选择与自动发现机制
+整套设计的枢纽是 Gradle Module Metadata 的 variant 选择：规则 Jar 发布时以 `arch-rules` usage 属性成为独立 variant，下游项目经标准依赖解析自动发现并消费规则，几乎零手工接线——library plugin 还会自动生成 ServiceLoader 注册条目，runner 据此发现规则定义。规则库有两种 flavor：**Standalone** 只含规则不含主代码，适合为不属于自己的代码（Core Java API、第三方 OSS 库）或通用规则（如"不要使用标记为 @Deprecated 的代码"）定规矩；**Bundled** 把规则随主库一起发布，规则 scope 到该库自己的 package 和 API。Netflix 明确推荐 bundled 方式：runner 能自动检测这类规则，并只在把该库当作依赖的 source sets 中运行。这个设计把规则维护从平台团队的中央瓶颈转移给 library 作者本人——谁废弃 API，谁就顺带发布监督其使用方式的规则，治理激励被对齐到依赖图的每个节点上。
 
-### 3. 与 `Netflix Real Time Service Topology` 的互补
-ArchRules 定义"架构应该怎样"，Service Topology 展示"架构实际怎样"——两者结合形成完整的架构治理闭环：规则定义→实时检测→违规告警→修复验证。
+### 3. API Lifecycle 案例：从事故响应到平台化能力
+起点是一次真实事故：某 library 发布了 backward-incompatible 变更，但被删代码其实已废弃多年——真正的问题不是鲁莽变更，而是 library 作者缺乏"下游谁还在用我的 API"的可见性，他们常年不知道何时能安全删除 deprecated 代码。团队先建立注解体系（@Deprecated、@Public、@Experimental，其余 API 默认视为 internal）形式化生命周期阶段，但注解本身回答不了"哪些下游项目用错了"。ArchRules 补上了闭环：作者编写 scope 到自己 package 的规则检测注解误用；内部 Nebula 标准 Gradle wrapper 在每个项目的 main-branch CI build 上自动启用 runner，自定义 reporter 把报告推送至内部 Developer Portal。作者由此确切看到哪些下游消费者在用 experimental、deprecated 或非 public API，从而有底气推进"破坏性"变更——被下游用法阻塞时也能精确定位到具体项目。价值不在单条规则，而在让"废弃→迁移→删除"的每个生命周期决策都有数据支撑。
 
-### 4. 误报率是架构规则系统的关键挑战
-过于严格的规则会产生大量误报，团队会学会忽略告警；过于宽松则漏过真正的违规。ArchRules 需要持续调校规则敏感度。
-
-### 5. 架构规则的可移植性
-Netflix 的 ArchRules 是针对自身微服务生态设计的，但规则模式（依赖方向、API 兼容性、资源使用限制）是通用的——其他组织可以借鉴模式但需要定制具体规则。
+### 4. 规模效应与自动修复路线图
+358 条（还在增加）规则跑在 5000+ 仓库上，检出近百万问题，其中约 1000 个属 High priority（会导致 build 失败）。这个量级让检出结果本身变成一张 fleet 级技术债务地图——最关键债务集中的区域直接浮现，排序和集中投入有了量化依据。ArchUnit 的失败报告足够具体详细，是自动修复工具的强输入信号：Netflix 正在探索 OpenRewrite 这类确定性方案与 LLM 这类非确定性方案的组合，并把失败信息以 IDE inspections 形式呈现列入计划。检测只是便宜的一半，修复才是前沿——规则形态清晰的问题交给确定性重写，其余交给模型解释。再与 [Netflix Real Time Service Topology](https://github.com/QianJinGuo/wiki-public/blob/main/entities/netflix-real-time-service-topology.md) 的运行时拓扑观测结合，"规则定义预期架构、拓扑呈现真实架构"，即可构成检测→告警→修复验证的治理闭环。
 
 ## 实践启示
 

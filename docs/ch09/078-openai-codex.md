@@ -1,10 +1,9 @@
 # OpenAI秘密矩阵曝光：Codex将所有设备连成超级电脑
 
-> 📊 Level ⭐⭐⭐⭐ | 9.7KB
+> 📊 Level ⭐⭐⭐⭐ | 13.3KB
 
 > 来源：[原文存档](https://x.com/testingcatalog/status/2055708109343994335)
 
-## OpenAI秘密矩阵曝光！你的所有设备，被Codex连成一台超级电脑
 来源：新智元 / ASI启示录
 
 ## 核心信息
@@ -56,9 +55,14 @@ Codex 直接化身世界级架构师，扫描整个项目。
 ```bash
 npx --yes local-client-prospector-skill
 
-## ## 相关实体
+## 相关实体
 
-## ## 相关实体
+- [AI 行业就业八大变化（腾讯研究院纵向对比）](https://github.com/QianJinGuo/wiki-public/blob/main/entities/ai-employment-eight-changes-tencent-research.md)
+- [CDP Bridge MCP：真实浏览器直连 MCP 工具](https://github.com/QianJinGuo/wiki-public/blob/main/entities/cdp-bridge-mcp-real-browser-agent.md)
+
+- Codex 通过 Computer Use 控制其他桌面设备
+- [GPT-5.4 与 Codex 互联](https://github.com/QianJinGuo/wiki-public/blob/main/entities/gpt54-codex-interconnects.md)
+
 ```
 利用 Computer Use 直接去地图、本地生活平台搜索附近商铺、健身房、餐厅，逐个点进去分析，提取电话和联系方式，吐出销售 Lead 表格。
 
@@ -78,6 +82,20 @@ OpenAI 正在做的，是利用大模型作为通用的操作接口，把高不�
 3. **认证漏洞暴露多设备信任模型的脆弱性**：同一 ChatGPT 账号下的第二台手机无需电脑端二次授权即可默认访问 Codex，说明当前实现采用账号级信任而非设备级验证。这与传统的 SSH 密钥+用户交互授权模式有本质区别，安全性建立在账号完整性而非设备独立性之上
 4. **上下文跨设备无缝流转消弭「在哪工作」的物理限制**：MacBook 运行代码时可跨越网络读取 Mac Mini 的本地文件、环境变量和记忆上下文，工作区切换不再需要手动选择设备。这将开发者的注意力从基础设施层抽离，聚焦于任务本身
 5. **分布式计算民主化的野望**：OpenAI 意图将高不可攀的分布式计算集群降维成消费级产品，让普通用户无需理解 SSH、内网穿透等概念即可调度多设备算力。这与当年「云计算将服务器变成公共事业」的叙事一脉相承，只是这次的控制平面从 CLI 变成了自然语言对话
+
+### 6. 手机成为 Agent 的「指挥所」：控制平面与执行平面分离
+Codex 的设备矩阵隐含一条清晰的架构分界：手机承载意图与审批，Mac Mini 与工作站承载实际执行。这并不是把屏幕投到手机上，而是让任务状态、命令审批、新任务派发都以手机为第一入口完成。对开发者而言，地理位移不再是工作的边界——通勤路上即可推进公司工作站上的任务，等待审批的阻塞时间被大幅压缩。这实质上是把「操作电脑」这件事拆成了决策层与执行层，AI 负责执行层，人保留决策层，是 Agent 时代人机分工的一次具体化。
+
+### 7. Locked Use 是 Agent 可用性的分水岭
+Computer Use 类 Agent 的致命弱点从来不是模型能力，而是运行时环境：依赖屏幕像素视觉反馈的工具，在锁屏、休眠、合盖场景下直接失能，使得「长时间无人值守任务」无从谈起。OpenAI 为 Codex 争取锁屏与休眠状态下常驻后台、继续驱动 Computer Use 的系统特权，等于把 Agent 从「借用人面前的一块屏幕」升级为「拥有独立运行资格的后台进程」。若这一特权在 macOS 与 Windows 上落地，Agent 的可用时段将从「人盯着的几个小时」扩展到全天候，这是与模型迭代同等量级的体验跃迁。
+
+### 8. Skills 生态是设备网络的软件飞轮
+硬件网络解决「算力在哪里」，Skills 生态解决「算力用来做什么」。`codex-complexity-optimizer` 让 Codex 以世界级架构师视角扫描整个代码库，`local-client-prospector-skill` 则驱动 Computer Use 在地图与本地生活平台上逐店铺提取联系方式、产出销售 Lead 表格——后者完全超出了传统「编程助手」的想象边界。当 Skills 以 npx 一行命令即可分发安装，Codex 的设备网络就具备了应用商店式的生态结构：设备规模决定算力供给，Skills 数量决定任务供给，两者相辅相成、缺一不可。
+
+### 9. 账号级信任置换设备级授权：便利与风险的一体两面
+Codex 把 SSH 密钥、内网穿透这类网络配置整体隐去，用户只需登录同一 ChatGPT 账号即完成设备互联——这是「傻瓜式消费级产品」定位的必然选择，也是 AGI Hunt 所发现漏洞的直接根源：同一账号下的第二台 iPhone 未经电脑端任何二次确认即默认获得控制权。传统远程访问的安全基线建立在「每台设备单独验证」之上，Codex 则把信任锚点整体上移到账号层，安全性与账号体系的完整性绑定。OpenAI 若要在消费级便利与最小权限原则之间取得平衡，设备级确认机制大概率是绕不开的补课环节。
+
+延伸阅读：Codex 通过 Computer Use 控制其他桌面设备、[GPT-5.4 与 Codex 互联](https://github.com/QianJinGuo/wiki-public/blob/main/entities/gpt54-codex-interconnects.md)；相关方法论参见 [Agent Security Architecture](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/agent-security-architecture.md) 与 [Agentic Workflow Patterns](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/agentic-workflow-patterns.md)。
 
 ## 实践启示
 1. **利用手机作为 Codex 网络的「遥控器」**：外出时可通过 ChatGPT 手机 App 审批公司工作站上的命令、派发新任务，实现跨物理空间的 Agent 协作流，将碎片化时间转化为生产力

@@ -68,9 +68,9 @@
 
 <p class="chapter-card__desc">理解大语言模型的内部机制：从 Token 到 Transformer，从预训练到推理</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:6.22%" title="⭐ 入门 · 31 篇"></i><i class="lv2" style="width:7.83%" title="⭐⭐ 工程师 · 39 篇"></i><i class="lv3" style="width:53.61%" title="⭐⭐⭐ 专家 · 267 篇"></i><i class="lv4" style="width:22.29%" title="⭐⭐⭐⭐ 科学家 · 111 篇"></i><i class="lv5" style="width:10.04%" title="⭐⭐⭐⭐⭐ 大师 · 50 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:6.22%" title="⭐ 入门 · 31 篇"></i><i class="lv2" style="width:7.83%" title="⭐⭐ 工程师 · 39 篇"></i><i class="lv3" style="width:53.41%" title="⭐⭐⭐ 专家 · 266 篇"></i><i class="lv4" style="width:22.49%" title="⭐⭐⭐⭐ 科学家 · 112 篇"></i><i class="lv5" style="width:10.04%" title="⭐⭐⭐⭐⭐ 大师 · 50 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 31 · ⭐⭐ 39 · ⭐⭐⭐ 267 · ⭐⭐⭐⭐ 111 · ⭐⭐⭐⭐⭐ 50</div>
+<div class="chapter-card__legend">⭐ 31 · ⭐⭐ 39 · ⭐⭐⭐ 266 · ⭐⭐⭐⭐ 112 · ⭐⭐⭐⭐⭐ 50</div>
 
 <ul class="chapter-card__samples">
 
@@ -285,9 +285,9 @@
 
 <p class="chapter-card__desc">最成熟的 Agent 品类：Claude Code、OpenClaw、Codex 深度拆解</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:7.96%" title="⭐⭐ 工程师 · 9 篇"></i><i class="lv3" style="width:43.36%" title="⭐⭐⭐ 专家 · 49 篇"></i><i class="lv4" style="width:32.74%" title="⭐⭐⭐⭐ 科学家 · 37 篇"></i><i class="lv5" style="width:15.93%" title="⭐⭐⭐⭐⭐ 大师 · 18 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:6.19%" title="⭐⭐ 工程师 · 7 篇"></i><i class="lv3" style="width:45.13%" title="⭐⭐⭐ 专家 · 51 篇"></i><i class="lv4" style="width:32.74%" title="⭐⭐⭐⭐ 科学家 · 37 篇"></i><i class="lv5" style="width:15.93%" title="⭐⭐⭐⭐⭐ 大师 · 18 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 9 · ⭐⭐⭐ 49 · ⭐⭐⭐⭐ 37 · ⭐⭐⭐⭐⭐ 18</div>
+<div class="chapter-card__legend">⭐⭐ 7 · ⭐⭐⭐ 51 · ⭐⭐⭐⭐ 37 · ⭐⭐⭐⭐⭐ 18</div>
 
 <ul class="chapter-card__samples">
 
@@ -295,7 +295,7 @@
 
 <li><span class="stars">⭐⭐</span><span class="sample-title">Kitta：领域深度定制的 Code Review Agent（阿里云龙蜥社区实践）</span></li>
 
-<li><span class="stars">⭐⭐</span><span class="sample-title">Claude Dispatch + 接口力量：AI 从 Chatbot 到 Agent Interface 的转变</span></li>
+<li><span class="stars">⭐⭐</span><span class="sample-title">Notes Inside China AI Labs Lambert</span></li>
 
 </ul>
 
@@ -519,9 +519,9 @@
 
 <li><span class="stars">⭐⭐</span><span class="sample-title">SunFinance: Textract+Claude准确率90.8%的ID提取方案</span></li>
 
-<li><span class="stars">⭐⭐⭐</span><span class="sample-title">Pixelle-Video — 阿里国际 AIDC 开源的全自动视频生成 pipeline 装配工</span></li>
+<li><span class="stars">⭐⭐⭐</span><span class="sample-title">Gemma 4 12B：Google 多模态本地模型 —— 扔掉编码器</span></li>
 
-<li><span class="stars">⭐⭐⭐</span><span class="sample-title">How transparent is DiffusionGemma (and why it matters)</span></li>
+<li><span class="stars">⭐⭐⭐</span><span class="sample-title">Pixelle-Video — 阿里国际 AIDC 开源的全自动视频生成 pipeline 装配工</span></li>
 
 </ul>
 
@@ -619,6 +619,6 @@
 </div>
 </section>
 
-<footer class="home-map__foot">📊 全书收录 1,780 篇编撰条目 · 20 章 · 5 篇 · 开源 · 每日更新<span>最近同步：2026-11-28</span></footer>
+<footer class="home-map__foot">📊 全书收录 1,780 篇编撰条目 · 20 章 · 5 篇 · 开源 · 每日更新<span>最近同步：2026-11-29</span></footer>
 
 </div>

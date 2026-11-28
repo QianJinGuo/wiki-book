@@ -1,6 +1,6 @@
 # Introducing Claude Platform on AWS: Anthropic's native platform, through your AWS account
 
-> 📊 Level ⭐⭐⭐ | 9.1KB
+> 📊 Level ⭐⭐⭐ | 13.7KB
 
 ## Claude Platform experience through AWS
 With Claude Platform on AWS, you work with the same APIs, features, and console experience available through Anthropic directly. This includes the [Messages API](https://platform.claude.com/docs/en/build-with-claude/working-with-messages), [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) (beta), [advisor tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool) (beta), [web search](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) and [web fetch](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-fetch-tool), [MCP connector](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector) (beta), [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) (beta), [code execution](https://platform.claude.com/docs/en/agents-and-tools/tool-use/code-execution-tool), [files API](https://platform.claude.com/docs/en/build-with-claude/files) (beta). For the full list of capabilities, see the [Claude Platform documentation](https://platform.claude.com/docs/en/home).
@@ -52,11 +52,32 @@ Claude Platform on AWS is available in US East (N. Virginia), US East (Ohio), US
 → [原文存档](https://aws.amazon.com/blogs/machine-learning/introducing-claude-platform-on-aws-anthropics-native-platform-through-your-aws-account/)
 
 ## 深度分析
-Claude Platform on AWS的发布代表了AI平台服务模式的一次重要演进：
-**1. 平台与云厂商的合纵连横**：Anthropic选择AWS作为首个原生平台合作伙伴，而非独立发展或选择其他云厂商，反映了AI公司在商业化阶段对成熟分发渠道的依赖。AWS的 Marketplace机制、IAM体系、CloudTrail审计能力为Enterprise AI提供了开箱即用的合规框架。
-**2. 身份与访问管理的范式整合**：将Anthropic原生平台体验嵌入AWS IAM体系，意味着企业无需管理独立的AI平台账号。原有AWS安全流程（SSO、权限策略、审计日志）可直接复用，大幅降低了企业引入AI能力的组织协调成本。
-**3. 数据边界的清晰界定**：明确说明"requests and data are processed outside the AWS security boundary"，将AI处理与云厂商基础设施解耦。这一定位适合无需严格数据本地化要求的场景，同时与Amazon Bedrock（数据在AWS边界内处理）形成互补。
-**4. 分发渠道vs技术壁垒**：Anthropic选择通过AWS分发而非自建Enterprise渠道，揭示了AI平台商业化的核心逻辑——在技术差异缩小后，分发渠道和用户体验成为竞争焦点。
+
+### 一、定位澄清：不是"Bedrock 上的 Claude"，而是原生平台的云分发
+
+Claude Platform on AWS 最容易被误读为又一个模型托管入口，但它与 Amazon Bedrock 上的 Claude 模型是两种不同形态的产品。Bedrock 模式下，客户调用的是 AWS 封装后的推理接口；Claude Platform on AWS 交付的则是 Anthropic 原生平台的完整体验——与直接访问 platform.claude.com 相同的 Messages API、Claude Managed Agents（beta）、advisor tool（beta）、web search / web fetch、MCP connector（beta）、Agent Skills（beta）、code execution、files API（beta），以及同一套 console。对客户的实际意义是：agent 工具链的原生能力不再需要等待云厂商逐个"翻译"成自家 API 形态，而是随平台整体到达；AWS 是第一个提供这种原生体验的云厂商，且接入不要求任何独立的凭证、合同或计费关系。
+
+平台运营方仍是 Anthropic，这界定了一个清晰的分工：Anthropic 负责平台本身的运行与演进，AWS 提供身份、计费、审计三条"信任轨道"。对客户而言，这更像把一个完整的平台型 SaaS 接进自己的云账号，而不是把模型搬进自己的安全边界内。
+
+### 二、workspace 与身份模型：多租户结构被"投影"到 IAM 之上
+
+workspace 是理解这套集成方式的核心概念，它同时承担两个角色。其一是组织分区：按项目、环境或团队隔离使用，同时保持集中的计费与管理。其二是权限原语：workspace 是 Claude Platform on AWS 在 IAM 侧的主资源（primary IAM resource），通过 IAM policy 对 workspace ARN 授予或拒绝访问，即可精确控制哪个 AWS principal 能使用哪个工作空间。
+
+认证支持两条路径：IAM with AWS Signature Version 4 与 API keys——官方建议高安全的生产场景用临时 IAM 凭证，探索试用用 API key；SDK 侧则通过 `anthropic-workspace-id` header 把请求路由到指定 workspace。这个设计的实质是：AI 平台的多租户模型被映射到 AWS 已有的身份体系之上，SSO、权限边界、条件策略等企业既有治理机制无需改造即可覆盖 AI 用量，避免了"每个 AI 平台一套账号体系"的碎片化。这也是 [Agent Security Architecture](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/agent-security-architecture.md) 中"身份是 agent 安全第一道边界"这一原则在云集成层的具体落地。
+
+### 三、对既有 AWS 客户的改变：采购、审计、成本三条线并入现有管道
+
+对已经运行在 AWS 上的企业，变化集中在三条管理线上。计费走 AWS Marketplace 按消费计量，AI 支出与其他 AWS 服务并列出现在同一账单中；审计上，发往 Claude Platform 的请求被 AWS CloudTrail 捕获，可沿用与任何其他 AWS 服务相同的监控与调查流程；成本归因上，Claude Console 提供按 workspace、IAM principal、时间段的用量分解，可与 CloudTrail、Marketplace 账单三方对账。
+
+客户端兼容性让切换入口的成本接近零：Claude Code、Claude Cowork 或任意 API client 只需指向自己的 workspace，web search、MCP connectors、agent skills、code execution、文件上传等能力即随之可用，已有代码无需为接入而修改。[Claude Code Aws Bedrock Guide](https://github.com/QianJinGuo/wiki-public/blob/main/entities/claude-code-aws-bedrock-guide.md) 记录的正是 Claude Code 在 AWS 上的接入实践，可作为落地时的对照参考。
+
+### 四、数据边界的取舍：与 Bedrock 互补而非替代
+
+公告明确写出了边界条件：平台由 Anthropic 运营，请求与数据的处理发生在 AWS security boundary 之外，因此适合没有严格 Regional data residency 要求的团队；对数据必须留在 AWS 边界内的场景（合规、主权、行业监管），Amazon Bedrock 仍是原生路径。这是一种少见的诚实定位——发布当天就说明了自己不适用的场景。对企业的决策含义是：选择轴心不是"哪个 Claude 更强"（模型能力相同），而是数据驻留要求与对原生 agent 工具链（Managed Agents、Agent Skills、MCP connector 等）的需求强度之间的权衡；两条路径互补，覆盖不同的合规姿态。GA 即覆盖北美、欧洲、亚太、南美的 17 个 Region，说明双方的分发野心从一开始就是全球企业市场。
+
+### 五、结构性解读：平台竞争从模型 API 转向"体验的分发"
+
+这次发布的深层信号是：被分发的东西不再是模型权重或推理 endpoint，而是一个完整的平台体验——agents 运行时、skills、MCP、代码执行构成的工具链整体。云厂商的角色从"模型的托管方"退到"分发与信任轨道的提供方"；Anthropic 则借助 AWS 的企业触达获得分发能力，而不必先自建 enterprise 销售渠道。在模型技术差异缩小后，分发渠道与体验一致性成为 AI 平台竞争的焦点，这一逻辑与 [Anthropic Claude Managed Agents Platform Launch](https://github.com/QianJinGuo/wiki-public/blob/main/entities/anthropic-claude-managed-agents-platform-launch.md) 所记录的平台化路线推进相互印证；更细的平台侧背景可参见 [Introducing Claude Platform On Aws](https://github.com/QianJinGuo/wiki-public/blob/main/entities/introducing-claude-platform-on-aws.md) 与 [Managed Agents Architecture](https://github.com/QianJinGuo/wiki-public/blob/main/concepts/managed-agents-architecture.md)。
 
 ## 实践启示
 1. **企业AI采购的新范式**：通过已有的云服务合同和安全管理体系引入AI能力，无需新建独立的AI平台治理框架。IT团队可以用熟悉的AWS工具管理AI支出和审计。
