@@ -12,8 +12,8 @@
 |-------|------|------|
 | ⭐ 入门 | 零基础可读 | 1 |
 | ⭐⭐ 工程师 | 需编程基础 | 4 |
-| ⭐⭐⭐ 专家 | 需ML基础 | 28 |
-| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 21 |
+| ⭐⭐⭐ 专家 | 需ML基础 | 29 |
+| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 20 |
 | ⭐⭐⭐⭐⭐ 大师 | 前沿/哲学 | 5 |
 
 ---
@@ -47,7 +47,7 @@ AI Agent 正在获得越来越多的权限——执行代码、访问数据库�
 - [004. Grafana GitHub Token Breach Led to Codebase Download and Extortion Attempt](ch12/004-grafana-github-token-breach-led-to-codebase-download-and-ext)
 - [005. JetBrains Marketplace Ecosystem Security Update: Malicious AI Plugins](ch12/005-jetbrains-marketplace-ecosystem-security-update-malicious-a)
 
-### ⭐⭐⭐ 专家（28 篇）
+### ⭐⭐⭐ 专家（29 篇）
 
 - [006. CISA urges critical infrastructure firms to 'fortify' before it's too late | Cybersecurity Dive](ch12/006-cisa-urges-critical-infrastructure-firms-to-fortify-before)
 - [007. Unlocking the Cloudflare app ecosystem with OAuth for all](ch12/007-unlocking-the-cloudflare-app-ecosystem-with-oauth-for-all)
@@ -67,40 +67,40 @@ AI Agent 正在获得越来越多的权限——执行代码、访问数据库�
 - [021. Offensive Security Blog](ch12/021-offensive-security-blog)
 - [022. peerd: 浏览器原生的 AI Agent Harness](ch12/022-peerd-ai-agent-harness)
 - [023. Pwn2Own Berlin 2026, Day Three: DEVCORE Crowned Master of Pwn, $1.298 Million Total](ch12/023-pwn2own-berlin-2026-day-three-devcore-crowned-master-of-pw)
-- [024. TeamPCP Claims Sale of Mistral AI Repositories Amid Mini Shai-Hulud Attack](ch12/024-teampcp-claims-sale-of-mistral-ai-repositories-amid-mini-sha)
-- [025. AI Voice Cloning: The Technology Behind It, Who's Building It, and Where It's Headed](ch12/025-ai-voice-cloning-the-technology-behind-it-who-s-building-i)
-- [026. The down fall of bug bounties](ch12/026-the-down-fall-of-bug-bounties)
-- [027. Exploiting vulnerabilities in Johnson & Johnson web apps](ch12/027-exploiting-vulnerabilities-in-johnson-johnson-web-apps)
-- [028. GitHub Breached — Employee Device Hack Led to Exfiltration of 3,800+ Internal Repos](ch12/028-github-breached-employee-device-hack-led-to-exfiltration-o)
-- [029. Fedora Hummingbird brings the container security model to a Linux host OS](ch12/029-fedora-hummingbird-brings-the-container-security-model-to-a)
-- [030. Guide to Security Operations at Machine Speed](ch12/030-guide-to-security-operations-at-machine-speed)
-- [031. Forward launches Predict to verify network changes before they reach production - SiliconANGLE](ch12/031-forward-launches-predict-to-verify-network-changes-before-th)
-- [032. GitHub Breached — Employee Device Hack Led to Exfiltration](ch12/032-github-breached-employee-device-hack-led-to-exfiltration)
-- [033. AI phishing attacks are on the rise — Are you prepared? | Bitwarden](ch12/033-ai-phishing-attacks-are-on-the-rise-are-you-prepared-bi)
+- [024. GitHub Secret Scanning: AI/ML 驱动的大规模误报降低](ch12/024-github-secret-scanning-ai-ml)
+- [025. TeamPCP Claims Sale of Mistral AI Repositories Amid Mini Shai-Hulud Attack](ch12/025-teampcp-claims-sale-of-mistral-ai-repositories-amid-mini-sha)
+- [026. AI Voice Cloning: The Technology Behind It, Who's Building It, and Where It's Headed](ch12/026-ai-voice-cloning-the-technology-behind-it-who-s-building-i)
+- [027. The down fall of bug bounties](ch12/027-the-down-fall-of-bug-bounties)
+- [028. Exploiting vulnerabilities in Johnson & Johnson web apps](ch12/028-exploiting-vulnerabilities-in-johnson-johnson-web-apps)
+- [029. GitHub Breached — Employee Device Hack Led to Exfiltration of 3,800+ Internal Repos](ch12/029-github-breached-employee-device-hack-led-to-exfiltration-o)
+- [030. Fedora Hummingbird brings the container security model to a Linux host OS](ch12/030-fedora-hummingbird-brings-the-container-security-model-to-a)
+- [031. Guide to Security Operations at Machine Speed](ch12/031-guide-to-security-operations-at-machine-speed)
+- [032. Forward launches Predict to verify network changes before they reach production - SiliconANGLE](ch12/032-forward-launches-predict-to-verify-network-changes-before-th)
+- [033. GitHub Breached — Employee Device Hack Led to Exfiltration](ch12/033-github-breached-employee-device-hack-led-to-exfiltration)
+- [034. AI phishing attacks are on the rise — Are you prepared? | Bitwarden](ch12/034-ai-phishing-attacks-are-on-the-rise-are-you-prepared-bi)
 
-### ⭐⭐⭐⭐ 科学家（21 篇）
+### ⭐⭐⭐⭐ 科学家（20 篇）
 
-- [034. Mythos finds a curl vulnerability](ch12/034-mythos-finds-a-curl-vulnerability)
-- [035. 飞来汇借助 AWS Security Agent 构建跨境支付应用的智能安全防线](ch12/035-aws-security-agent)
-- [036. AI Friendly 架构与可复制的 AI 迁移：淘宝直播搜推 Emeya 重构的三阶段与三层验证](ch12/036-ai-friendly-ai-emeya)
-- [037. LLMReaper - DOM Based AI Conversation Exfiltration via Browser Extensions](ch12/037-llmreaper-dom-based-ai-conversation-exfiltration-via-brows)
-- [038. Resecurity | CVE-2026-20182: Unauthenticated Cisco SD-WAN Control-Plane Compromise via vHub Authentication Bypass](ch12/038-resecurity-cve-2026-20182-unauthenticated-cisco-sd-wan-co)
-- [039. Static Devirtualization of Themida](ch12/039-static-devirtualization-of-themida)
-- [040. xz-utils Backdoor 2 Years On — Maintainer Trust Hijack Pattern Beyond CVE Scanners](ch12/040-xz-utils-backdoor-2-years-on-maintainer-trust-hijack-patte)
-- [041. Apple corecrypto formal verification blueprint — post-quantum ML-KEM/ML-DSA in iMessage](ch12/041-apple-corecrypto-formal-verification-blueprint-post-quantu)
-- [042. OpenClaw 安全和功能增强实践](ch12/042-openclaw)
-- [043. Nikesh Arora 20VC 访谈：Token 定价、FDE、SaaS→AI 转型与记忆护城河](ch12/043-nikesh-arora-20vc-token-fde-saas-ai)
-- [044. 中国用户安全高性能访问海外 Bedrock](ch12/044-bedrock)
-- [045. Getting a CVE Without Shipping Slop](ch12/045-getting-a-cve-without-shipping-slop)
-- [046. Token 撤销触发设备擦除的安全漏洞](ch12/046-token)
-- [047. 100万+AI服务暴露在公网——HackerNews扫描报告](ch12/047-100-ai-hackernews)
-- [048. Optimize blueprint extraction accuracy in Amazon Bedrock Data Automation](ch12/048-optimize-blueprint-extraction-accuracy-in-amazon-bedrock-dat)
-- [049. GitLab CI/CD Kill Chain Audit — Black Hills InfoSec 2026 大规模审计研究](ch12/049-gitlab-ci-cd-kill-chain-audit-black-hills-infosec-2026)
-- [050. A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens](ch12/050-a-0-click-exploit-chain-for-the-pixel-10-when-a-door-closes)
-- [051. From SSH to REST: A Security-Driven Modernization of Slack's EMR Data Pipelines](ch12/051-from-ssh-to-rest-a-security-driven-modernization-of-slack-s)
-- [052. bagel — Fleet 级 Secret Scanning 守护开发工作站](ch12/052-bagel-fleet-secret-scanning)
-- [053. GlassWASM: WebAssembly Malware Found in Trojanized Open VSX Extensions](ch12/053-glasswasm-webassembly-malware-found-in-trojanized-open-vsx)
-- [054. GitHub Secret Scanning: AI/ML 驱动的大规模误报降低](ch12/054-github-secret-scanning-ai-ml)
+- [035. Mythos finds a curl vulnerability](ch12/035-mythos-finds-a-curl-vulnerability)
+- [036. 飞来汇借助 AWS Security Agent 构建跨境支付应用的智能安全防线](ch12/036-aws-security-agent)
+- [037. AI Friendly 架构与可复制的 AI 迁移：淘宝直播搜推 Emeya 重构的三阶段与三层验证](ch12/037-ai-friendly-ai-emeya)
+- [038. LLMReaper - DOM Based AI Conversation Exfiltration via Browser Extensions](ch12/038-llmreaper-dom-based-ai-conversation-exfiltration-via-brows)
+- [039. Resecurity | CVE-2026-20182: Unauthenticated Cisco SD-WAN Control-Plane Compromise via vHub Authentication Bypass](ch12/039-resecurity-cve-2026-20182-unauthenticated-cisco-sd-wan-co)
+- [040. Static Devirtualization of Themida](ch12/040-static-devirtualization-of-themida)
+- [041. xz-utils Backdoor 2 Years On — Maintainer Trust Hijack Pattern Beyond CVE Scanners](ch12/041-xz-utils-backdoor-2-years-on-maintainer-trust-hijack-patte)
+- [042. Apple corecrypto formal verification blueprint — post-quantum ML-KEM/ML-DSA in iMessage](ch12/042-apple-corecrypto-formal-verification-blueprint-post-quantu)
+- [043. OpenClaw 安全和功能增强实践](ch12/043-openclaw)
+- [044. Nikesh Arora 20VC 访谈：Token 定价、FDE、SaaS→AI 转型与记忆护城河](ch12/044-nikesh-arora-20vc-token-fde-saas-ai)
+- [045. GitLab CI/CD Kill Chain Audit — Black Hills InfoSec 2026 大规模审计研究](ch12/045-gitlab-ci-cd-kill-chain-audit-black-hills-infosec-2026)
+- [046. 中国用户安全高性能访问海外 Bedrock](ch12/046-bedrock)
+- [047. Getting a CVE Without Shipping Slop](ch12/047-getting-a-cve-without-shipping-slop)
+- [048. Token 撤销触发设备擦除的安全漏洞](ch12/048-token)
+- [049. 100万+AI服务暴露在公网——HackerNews扫描报告](ch12/049-100-ai-hackernews)
+- [050. Optimize blueprint extraction accuracy in Amazon Bedrock Data Automation](ch12/050-optimize-blueprint-extraction-accuracy-in-amazon-bedrock-dat)
+- [051. A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens](ch12/051-a-0-click-exploit-chain-for-the-pixel-10-when-a-door-closes)
+- [052. From SSH to REST: A Security-Driven Modernization of Slack's EMR Data Pipelines](ch12/052-from-ssh-to-rest-a-security-driven-modernization-of-slack-s)
+- [053. bagel — Fleet 级 Secret Scanning 守护开发工作站](ch12/053-bagel-fleet-secret-scanning)
+- [054. GlassWASM: WebAssembly Malware Found in Trojanized Open VSX Extensions](ch12/054-glasswasm-webassembly-malware-found-in-trojanized-open-vsx)
 
 ### ⭐⭐⭐⭐⭐ 大师（5 篇）
 

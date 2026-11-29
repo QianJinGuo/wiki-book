@@ -11,8 +11,8 @@
 | Level | 含义 | 篇数 |
 |-------|------|------|
 | ⭐⭐ 工程师 | 需编程基础 | 1 |
-| ⭐⭐⭐ 专家 | 需ML基础 | 4 |
-| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 8 |
+| ⭐⭐⭐ 专家 | 需ML基础 | 3 |
+| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 9 |
 | ⭐⭐⭐⭐⭐ 大师 | 前沿/哲学 | 2 |
 
 ---
@@ -39,18 +39,18 @@
 
 - [001. The Complexity of Simplicity | Jim Nielsen's Notes](ch19/001-the-complexity-of-simplicity-jim-nielsen-s-notes)
 
-### ⭐⭐⭐ 专家（4 篇）
+### ⭐⭐⭐ 专家（3 篇）
 
 - [002. 世界模型的DeepSeek时刻！魔芯Flash World Model降本70%，跑出50FPS实时交互](ch19/002-deepseek-flash-world-model-70-50fps)
 - [003. Prompt Injection 的机制解释：基于角色感知的 LLM 安全分析](ch19/003-prompt-injection-llm)
 - [004. Count Anything - 文本引导的通用目标计数框架](ch19/004-count-anything)
-- [005. From AGI to ASI](ch19/005-from-agi-to-asi)
 
-### ⭐⭐⭐⭐ 科学家（8 篇）
+### ⭐⭐⭐⭐ 科学家（9 篇）
 
-- [006. PoS：用显式信念状态识别并打破 Belief Trapping](ch19/006-pos-belief-trapping)
-- [007. 推荐系统进入大模型时刻：昇腾 NPU 如何支撑千亿级生成式推荐落地](ch19/007-npu)
-- [008. 腾讯 TGR：生成式推荐技术栈的三条路径——重塑排序、替换级联、推理增强](ch19/008-tgr)
+- [005. PoS：用显式信念状态识别并打破 Belief Trapping](ch19/005-pos-belief-trapping)
+- [006. 推荐系统进入大模型时刻：昇腾 NPU 如何支撑千亿级生成式推荐落地](ch19/006-npu)
+- [007. 腾讯 TGR：生成式推荐技术栈的三条路径——重塑排序、替换级联、推理增强](ch19/007-tgr)
+- [008. From AGI to ASI](ch19/008-from-agi-to-asi)
 - [009. Softmax 与交叉熵的隐藏精度 Bug：Precision Cliff 与官方修法（DeepMind 2026）](ch19/009-softmax-bug-precision-cliff-deepmind-2026)
 - [010. NeurIPS 2026 Pangram 事件：闭源 AI 检测器用于学术 desk-reject 的方法论争议](ch19/010-neurips-2026-pangram-ai-desk-reject)
 - [011. Lean Software Scaling Laws](ch19/011-lean-software-scaling-laws)

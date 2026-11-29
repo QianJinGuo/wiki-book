@@ -10,8 +10,8 @@
 
 | Level | 含义 | 篇数 |
 |-------|------|------|
-| ⭐⭐ 工程师 | 需编程基础 | 2 |
-| ⭐⭐⭐ 专家 | 需ML基础 | 17 |
+| ⭐⭐ 工程师 | 需编程基础 | 1 |
+| ⭐⭐⭐ 专家 | 需ML基础 | 18 |
 | ⭐⭐⭐⭐ 科学家 | 需研究背景 | 4 |
 | ⭐⭐⭐⭐⭐ 大师 | 前沿/哲学 | 6 |
 
@@ -33,30 +33,30 @@
 
 ## 本章内容
 
-### ⭐⭐ 工程师（2 篇）
+### ⭐⭐ 工程师（1 篇）
 
 - [001. 不用人类手写训练框架了！AI自己写代码，训出1B端侧「小钢炮」](ch15/001-ai-1b)
-- [002. EMO: Pretraining mixture of experts for emergent modularity | Ai2](ch15/002-emo-pretraining-mixture-of-experts-for-emergent-modularity)
 
-### ⭐⭐⭐ 专家（17 篇）
+### ⭐⭐⭐ 专家（18 篇）
 
-- [003. DeepSeek V4 训练方法论深度解读](ch15/003-deepseek-v4)
-- [004. NVIDIA Blackwell MLPerf Training 6.0 基准测试结果（2026-06）](ch15/004-nvidia-blackwell-mlperf-training-6-0-2026-06)
-- [005. Yann Dubois（OpenAI Post-Training）× Matt Turck 深度访谈：GPT-5.5、RL 突破、后训练流水线](ch15/005-yann-dubois-openai-post-training-matt-turck-gpt-5-5-rl)
-- [006. 2026 年面向 LLM 的 RL 方法总结：从 PPO 到 DPO 到 GRPO，再到多智能体 RL](ch15/006-2026-llm-rl-ppo-dpo-grpo-rl)
-- [007. Predicting Risk in Content Launches](ch15/007-predicting-risk-in-content-launches)
-- [008. 多模态预训练物理：知识流、模态协同、早期统一与高效配方（arXiv 2608.05000）](ch15/008-arxiv-2608-05000)
+- [002. DeepSeek V4 训练方法论深度解读](ch15/002-deepseek-v4)
+- [003. NVIDIA Blackwell MLPerf Training 6.0 基准测试结果（2026-06）](ch15/003-nvidia-blackwell-mlperf-training-6-0-2026-06)
+- [004. Yann Dubois（OpenAI Post-Training）× Matt Turck 深度访谈：GPT-5.5、RL 突破、后训练流水线](ch15/004-yann-dubois-openai-post-training-matt-turck-gpt-5-5-rl)
+- [005. 2026 年面向 LLM 的 RL 方法总结：从 PPO 到 DPO 到 GRPO，再到多智能体 RL](ch15/005-2026-llm-rl-ppo-dpo-grpo-rl)
+- [006. Predicting Risk in Content Launches](ch15/006-predicting-risk-in-content-launches)
+- [007. 多模态预训练物理：知识流、模态协同、早期统一与高效配方（arXiv 2608.05000）](ch15/007-arxiv-2608-05000)
+- [008. LLM Post-Training全景指南：从RLHF到GRPO再到AgenticRL](ch15/008-llm-post-training-rlhf-grpo-agenticrl)
 - [009. SFT+DPO 双阶段微调：Qwen3-1.7B Tool Calling 精度提升方案](ch15/009-sft-dpo-qwen3-1-7b-tool-calling)
 - [010. 无惧Off-Policy偏移！Bengio团队解绑后训练，大模型RL提速50倍](ch15/010-off-policy-bengio-rl-50)
-- [011. Is One Layer Enough? 单层 RL 训练可超越全参数训练](ch15/011-is-one-layer-enough-rl)
-- [012. PhoneWorld (arxiv 2605.29486)：腾讯混元+港中深+人大+武大 规模化可训练 mock Android 环境基础设施（机器之心解读）](ch15/012-phoneworld-arxiv-2605-29486-mock-android)
-- [013. LLM Post-Training全景指南：从RLHF到GRPO再到AgenticRL](ch15/013-llm-post-training-rlhf-grpo-agenticrl)
-- [014. What I've been building: ATOM Report, post-training course, finishing my book, and ongoing research](ch15/014-what-i-ve-been-building-atom-report-post-training-course)
-- [015. Reinforcing Recursive Language Models | alphaXiv](ch15/015-reinforcing-recursive-language-models-alphaxiv)
-- [016. 百度文心大模型后训练进化（ERNIE 3.0→5.0）](ch15/016-ernie-3-0-5-0)
-- [017. Overcoming Reward Signal Challenges: Verifiable Rewards-based RL with GRPO on SageMaker AI](ch15/017-overcoming-reward-signal-challenges-verifiable-rewards-base)
-- [018. Heidi Health 临床 AI 微调：小模型通过偏好信号达前沿水平](ch15/018-heidi-health-ai)
-- [019. Notes on pretraining parallelisms and failed training runs.](ch15/019-notes-on-pretraining-parallelisms-and-failed-training-runs)
+- [011. EMO: Pretraining mixture of experts for emergent modularity | Ai2](ch15/011-emo-pretraining-mixture-of-experts-for-emergent-modularity)
+- [012. Notes on pretraining parallelisms and failed training runs.](ch15/012-notes-on-pretraining-parallelisms-and-failed-training-runs)
+- [013. Is One Layer Enough? 单层 RL 训练可超越全参数训练](ch15/013-is-one-layer-enough-rl)
+- [014. PhoneWorld (arxiv 2605.29486)：腾讯混元+港中深+人大+武大 规模化可训练 mock Android 环境基础设施（机器之心解读）](ch15/014-phoneworld-arxiv-2605-29486-mock-android)
+- [015. What I've been building: ATOM Report, post-training course, finishing my book, and ongoing research](ch15/015-what-i-ve-been-building-atom-report-post-training-course)
+- [016. Reinforcing Recursive Language Models | alphaXiv](ch15/016-reinforcing-recursive-language-models-alphaxiv)
+- [017. 百度文心大模型后训练进化（ERNIE 3.0→5.0）](ch15/017-ernie-3-0-5-0)
+- [018. Overcoming Reward Signal Challenges: Verifiable Rewards-based RL with GRPO on SageMaker AI](ch15/018-overcoming-reward-signal-challenges-verifiable-rewards-base)
+- [019. Heidi Health 临床 AI 微调：小模型通过偏好信号达前沿水平](ch15/019-heidi-health-ai)
 
 ### ⭐⭐⭐⭐ 科学家（4 篇）
 

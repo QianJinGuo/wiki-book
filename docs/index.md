@@ -68,9 +68,9 @@
 
 <p class="chapter-card__desc">理解大语言模型的内部机制：从 Token 到 Transformer，从预训练到推理</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:6.22%" title="⭐ 入门 · 31 篇"></i><i class="lv2" style="width:7.83%" title="⭐⭐ 工程师 · 39 篇"></i><i class="lv3" style="width:53.41%" title="⭐⭐⭐ 专家 · 266 篇"></i><i class="lv4" style="width:22.49%" title="⭐⭐⭐⭐ 科学家 · 112 篇"></i><i class="lv5" style="width:10.04%" title="⭐⭐⭐⭐⭐ 大师 · 50 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:6.02%" title="⭐ 入门 · 30 篇"></i><i class="lv2" style="width:7.43%" title="⭐⭐ 工程师 · 37 篇"></i><i class="lv3" style="width:54.42%" title="⭐⭐⭐ 专家 · 271 篇"></i><i class="lv4" style="width:22.09%" title="⭐⭐⭐⭐ 科学家 · 110 篇"></i><i class="lv5" style="width:10.04%" title="⭐⭐⭐⭐⭐ 大师 · 50 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 31 · ⭐⭐ 39 · ⭐⭐⭐ 266 · ⭐⭐⭐⭐ 112 · ⭐⭐⭐⭐⭐ 50</div>
+<div class="chapter-card__legend">⭐ 30 · ⭐⭐ 37 · ⭐⭐⭐ 271 · ⭐⭐⭐⭐ 110 · ⭐⭐⭐⭐⭐ 50</div>
 
 <ul class="chapter-card__samples">
 
@@ -155,9 +155,9 @@
 
 <p class="chapter-card__desc">什么是 Agent？从 ReAct 到 Agentic Engineering 的范式跃迁</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.68%" title="⭐ 入门 · 7 篇"></i><i class="lv2" style="width:6.25%" title="⭐⭐ 工程师 · 26 篇"></i><i class="lv3" style="width:44.23%" title="⭐⭐⭐ 专家 · 184 篇"></i><i class="lv4" style="width:32.21%" title="⭐⭐⭐⭐ 科学家 · 134 篇"></i><i class="lv5" style="width:15.62%" title="⭐⭐⭐⭐⭐ 大师 · 65 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.68%" title="⭐ 入门 · 7 篇"></i><i class="lv2" style="width:6.25%" title="⭐⭐ 工程师 · 26 篇"></i><i class="lv3" style="width:43.99%" title="⭐⭐⭐ 专家 · 183 篇"></i><i class="lv4" style="width:32.45%" title="⭐⭐⭐⭐ 科学家 · 135 篇"></i><i class="lv5" style="width:15.62%" title="⭐⭐⭐⭐⭐ 大师 · 65 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 7 · ⭐⭐ 26 · ⭐⭐⭐ 184 · ⭐⭐⭐⭐ 134 · ⭐⭐⭐⭐⭐ 65</div>
+<div class="chapter-card__legend">⭐ 7 · ⭐⭐ 26 · ⭐⭐⭐ 183 · ⭐⭐⭐⭐ 135 · ⭐⭐⭐⭐⭐ 65</div>
 
 <ul class="chapter-card__samples">
 
@@ -233,17 +233,17 @@
 
 <p class="chapter-card__desc">Agent 的手脚：Skill 系统、MCP 协议、Tool Use</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:7.94%" title="⭐⭐ 工程师 · 5 篇"></i><i class="lv3" style="width:33.33%" title="⭐⭐⭐ 专家 · 21 篇"></i><i class="lv4" style="width:33.33%" title="⭐⭐⭐⭐ 科学家 · 21 篇"></i><i class="lv5" style="width:25.40%" title="⭐⭐⭐⭐⭐ 大师 · 16 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:6.35%" title="⭐⭐ 工程师 · 4 篇"></i><i class="lv3" style="width:34.92%" title="⭐⭐⭐ 专家 · 22 篇"></i><i class="lv4" style="width:33.33%" title="⭐⭐⭐⭐ 科学家 · 21 篇"></i><i class="lv5" style="width:25.40%" title="⭐⭐⭐⭐⭐ 大师 · 16 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 5 · ⭐⭐⭐ 21 · ⭐⭐⭐⭐ 21 · ⭐⭐⭐⭐⭐ 16</div>
+<div class="chapter-card__legend">⭐⭐ 4 · ⭐⭐⭐ 22 · ⭐⭐⭐⭐ 21 · ⭐⭐⭐⭐⭐ 16</div>
 
 <ul class="chapter-card__samples">
 
 <li><span class="stars">⭐⭐</span><span class="sample-title">Building and connecting a production-ready ecommerce MCP server using Amazon Bedrock AgentCore and Mistral AI Studio</span></li>
 
-<li><span class="stars">⭐⭐</span><span class="sample-title">你写的 Skill，及格了吗？</span></li>
-
 <li><span class="stars">⭐⭐</span><span class="sample-title">我用 SKILL.md 做了一个简历生成器</span></li>
+
+<li><span class="stars">⭐⭐</span><span class="sample-title">当我把AI变成一个\&quot;算法\&quot;：Skill工程化设计的心路历程</span></li>
 
 </ul>
 
@@ -285,9 +285,9 @@
 
 <p class="chapter-card__desc">最成熟的 Agent 品类：Claude Code、OpenClaw、Codex 深度拆解</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:6.19%" title="⭐⭐ 工程师 · 7 篇"></i><i class="lv3" style="width:45.13%" title="⭐⭐⭐ 专家 · 51 篇"></i><i class="lv4" style="width:32.74%" title="⭐⭐⭐⭐ 科学家 · 37 篇"></i><i class="lv5" style="width:15.93%" title="⭐⭐⭐⭐⭐ 大师 · 18 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:6.19%" title="⭐⭐ 工程师 · 7 篇"></i><i class="lv3" style="width:44.25%" title="⭐⭐⭐ 专家 · 50 篇"></i><i class="lv4" style="width:32.74%" title="⭐⭐⭐⭐ 科学家 · 37 篇"></i><i class="lv5" style="width:16.81%" title="⭐⭐⭐⭐⭐ 大师 · 19 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 7 · ⭐⭐⭐ 51 · ⭐⭐⭐⭐ 37 · ⭐⭐⭐⭐⭐ 18</div>
+<div class="chapter-card__legend">⭐⭐ 7 · ⭐⭐⭐ 50 · ⭐⭐⭐⭐ 37 · ⭐⭐⭐⭐⭐ 19</div>
 
 <ul class="chapter-card__samples">
 
@@ -346,9 +346,9 @@
 
 <p class="chapter-card__desc">Agent 上生产：Bedrock AgentCore、沙箱、多租户</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.54%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:6.52%" title="⭐⭐ 工程师 · 12 篇"></i><i class="lv3" style="width:57.61%" title="⭐⭐⭐ 专家 · 106 篇"></i><i class="lv4" style="width:25.54%" title="⭐⭐⭐⭐ 科学家 · 47 篇"></i><i class="lv5" style="width:9.78%" title="⭐⭐⭐⭐⭐ 大师 · 18 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.54%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:5.98%" title="⭐⭐ 工程师 · 11 篇"></i><i class="lv3" style="width:58.15%" title="⭐⭐⭐ 专家 · 107 篇"></i><i class="lv4" style="width:25.54%" title="⭐⭐⭐⭐ 科学家 · 47 篇"></i><i class="lv5" style="width:9.78%" title="⭐⭐⭐⭐⭐ 大师 · 18 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 12 · ⭐⭐⭐ 106 · ⭐⭐⭐⭐ 47 · ⭐⭐⭐⭐⭐ 18</div>
+<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 11 · ⭐⭐⭐ 107 · ⭐⭐⭐⭐ 47 · ⭐⭐⭐⭐⭐ 18</div>
 
 <ul class="chapter-card__samples">
 
@@ -372,9 +372,9 @@
 
 <p class="chapter-card__desc">Agent 权限越大，安全责任越重：凭据、审计、合规</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.69%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:6.78%" title="⭐⭐ 工程师 · 4 篇"></i><i class="lv3" style="width:47.46%" title="⭐⭐⭐ 专家 · 28 篇"></i><i class="lv4" style="width:35.59%" title="⭐⭐⭐⭐ 科学家 · 21 篇"></i><i class="lv5" style="width:8.47%" title="⭐⭐⭐⭐⭐ 大师 · 5 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.69%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:6.78%" title="⭐⭐ 工程师 · 4 篇"></i><i class="lv3" style="width:49.15%" title="⭐⭐⭐ 专家 · 29 篇"></i><i class="lv4" style="width:33.90%" title="⭐⭐⭐⭐ 科学家 · 20 篇"></i><i class="lv5" style="width:8.47%" title="⭐⭐⭐⭐⭐ 大师 · 5 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 4 · ⭐⭐⭐ 28 · ⭐⭐⭐⭐ 21 · ⭐⭐⭐⭐⭐ 5</div>
+<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 4 · ⭐⭐⭐ 29 · ⭐⭐⭐⭐ 20 · ⭐⭐⭐⭐⭐ 5</div>
 
 <ul class="chapter-card__samples">
 
@@ -459,17 +459,17 @@
 
 <p class="chapter-card__desc">打造专属模型：PPO → DPO → GRPO，合成数据，课程学习</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:6.90%" title="⭐⭐ 工程师 · 2 篇"></i><i class="lv3" style="width:58.62%" title="⭐⭐⭐ 专家 · 17 篇"></i><i class="lv4" style="width:13.79%" title="⭐⭐⭐⭐ 科学家 · 4 篇"></i><i class="lv5" style="width:20.69%" title="⭐⭐⭐⭐⭐ 大师 · 6 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:3.45%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:62.07%" title="⭐⭐⭐ 专家 · 18 篇"></i><i class="lv4" style="width:13.79%" title="⭐⭐⭐⭐ 科学家 · 4 篇"></i><i class="lv5" style="width:20.69%" title="⭐⭐⭐⭐⭐ 大师 · 6 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 2 · ⭐⭐⭐ 17 · ⭐⭐⭐⭐ 4 · ⭐⭐⭐⭐⭐ 6</div>
+<div class="chapter-card__legend">⭐⭐ 1 · ⭐⭐⭐ 18 · ⭐⭐⭐⭐ 4 · ⭐⭐⭐⭐⭐ 6</div>
 
 <ul class="chapter-card__samples">
 
 <li><span class="stars">⭐⭐</span><span class="sample-title">不用人类手写训练框架了！AI自己写代码，训出1B端侧「小钢炮」</span></li>
 
-<li><span class="stars">⭐⭐</span><span class="sample-title">EMO: Pretraining mixture of experts for emergent modularity | Ai2</span></li>
-
 <li><span class="stars">⭐⭐⭐</span><span class="sample-title">DeepSeek V4 训练方法论深度解读</span></li>
+
+<li><span class="stars">⭐⭐⭐</span><span class="sample-title">NVIDIA Blackwell MLPerf Training 6.0 基准测试结果（2026-06）</span></li>
 
 </ul>
 
@@ -572,9 +572,9 @@
 
 <p class="chapter-card__desc">Scaling Law、涌现能力、世界模型、自我博弈</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:6.67%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:26.67%" title="⭐⭐⭐ 专家 · 4 篇"></i><i class="lv4" style="width:53.33%" title="⭐⭐⭐⭐ 科学家 · 8 篇"></i><i class="lv5" style="width:13.33%" title="⭐⭐⭐⭐⭐ 大师 · 2 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:6.67%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:20.00%" title="⭐⭐⭐ 专家 · 3 篇"></i><i class="lv4" style="width:60.00%" title="⭐⭐⭐⭐ 科学家 · 9 篇"></i><i class="lv5" style="width:13.33%" title="⭐⭐⭐⭐⭐ 大师 · 2 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 1 · ⭐⭐⭐ 4 · ⭐⭐⭐⭐ 8 · ⭐⭐⭐⭐⭐ 2</div>
+<div class="chapter-card__legend">⭐⭐ 1 · ⭐⭐⭐ 3 · ⭐⭐⭐⭐ 9 · ⭐⭐⭐⭐⭐ 2</div>
 
 <ul class="chapter-card__samples">
 
@@ -619,6 +619,6 @@
 </div>
 </section>
 
-<footer class="home-map__foot">📊 全书收录 1,780 篇编撰条目 · 20 章 · 5 篇 · 开源 · 每日更新<span>最近同步：2026-11-29</span></footer>
+<footer class="home-map__foot">📊 全书收录 1,780 篇编撰条目 · 20 章 · 5 篇 · 开源 · 每日更新<span>最近同步：2026-11-30</span></footer>
 
 </div>

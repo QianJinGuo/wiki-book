@@ -51,11 +51,11 @@
 - [010. Perceptron Mk1 shocks with highly performant video analysis AI model 80-90% cheaper than Anthropic, OpenAI & Google](ch17/010-perceptron-mk1-shocks-with-highly-performant-video-analysis)
 - [011. Mistral Shieldstral — Policy-Adaptive Multimodal Safety Classifier](ch17/011-mistral-shieldstral-policy-adaptive-multimodal-safety-clas)
 - [012. Netflix 可控 AI 视频编辑：Vera 与 VOID 模型](ch17/012-netflix-ai-vera-void)
-- [013. MolmoMotion：语言引导的 3D 运动预测模型](ch17/013-molmomotion-3d)
-- [014. FLAT: Feedforward Latent Triangle Splatting](ch17/014-flat-feedforward-latent-triangle-splatting)
-- [015. PersonaVLM — 长期个性化多模态大模型](ch17/015-personavlm)
-- [016. Multimodal AI for Searchable Aerial Imagery at Scale](ch17/016-multimodal-ai-for-searchable-aerial-imagery-at-scale)
-- [017. Moebius: 0.2B Lightweight Image Inpainting with 10B-Level Performance](ch17/017-moebius-0-2b-lightweight-image-inpainting-with-10b-level-pe)
+- [013. Moebius: 0.2B Lightweight Image Inpainting with 10B-Level Performance](ch17/013-moebius-0-2b-lightweight-image-inpainting-with-10b-level-pe)
+- [014. MolmoMotion：语言引导的 3D 运动预测模型](ch17/014-molmomotion-3d)
+- [015. FLAT: Feedforward Latent Triangle Splatting](ch17/015-flat-feedforward-latent-triangle-splatting)
+- [016. PersonaVLM — 长期个性化多模态大模型](ch17/016-personavlm)
+- [017. Multimodal AI for Searchable Aerial Imagery at Scale](ch17/017-multimodal-ai-for-searchable-aerial-imagery-at-scale)
 
 ### ⭐⭐⭐⭐ 科学家（3 篇）
 

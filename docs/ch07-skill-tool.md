@@ -10,8 +10,8 @@
 
 | Level | 含义 | 篇数 |
 |-------|------|------|
-| ⭐⭐ 工程师 | 需编程基础 | 5 |
-| ⭐⭐⭐ 专家 | 需ML基础 | 21 |
+| ⭐⭐ 工程师 | 需编程基础 | 4 |
+| ⭐⭐⭐ 专家 | 需ML基础 | 22 |
 | ⭐⭐⭐⭐ 科学家 | 需研究背景 | 21 |
 | ⭐⭐⭐⭐⭐ 大师 | 前沿/哲学 | 16 |
 
@@ -35,21 +35,21 @@ Agent 能不能"动手做事"，取决于它有什么工具。
 
 ## 本章内容
 
-### ⭐⭐ 工程师（5 篇）
+### ⭐⭐ 工程师（4 篇）
 
 - [001. Building and connecting a production-ready ecommerce MCP server using Amazon Bedrock AgentCore and Mistral AI Studio](ch07/001-building-and-connecting-a-production-ready-ecommerce-mcp-ser)
-- [002. 你写的 Skill，及格了吗？](ch07/002-skill)
-- [003. 我用 SKILL.md 做了一个简历生成器](ch07/003-skill-md)
-- [004. 当我把AI变成一个\"算法\"：Skill工程化设计的心路历程](ch07/004-ai-skill)
-- [005. 如何构建生产准备的AI代理：MCP、CLI与技能——适合合适的工作的工具](ch07/005-ai-mcp-cli)
+- [002. 我用 SKILL.md 做了一个简历生成器](ch07/002-skill-md)
+- [003. 当我把AI变成一个\"算法\"：Skill工程化设计的心路历程](ch07/003-ai-skill)
+- [004. 如何构建生产准备的AI代理：MCP、CLI与技能——适合合适的工作的工具](ch07/004-ai-mcp-cli)
 
-### ⭐⭐⭐ 专家（21 篇）
+### ⭐⭐⭐ 专家（22 篇）
 
-- [006. Embabel](ch07/006-embabel)
-- [007. 电商 AI 操作系统崛起：从「工具人」到「All in One」+ 行业 KnowHow Skill 化 + 5 巨头 Headless 布局](ch07/007-ai-all-in-one-knowhow-skill-5-headless)
-- [008. Defense-as-Skill：把 Agent 运行时安全守卫做成可进化 Skill（SkillSonar / SCOPE-R）](ch07/008-defense-as-skill-agent-skill-skillsonar-scope-r)
-- [009. Agent、MCP、Skill、CLI、Model 一次讲透：老系统接入 AI 的概念地图与三条路径](ch07/009-agent-mcp-skill-cli-model-ai)
-- [010. 高德交易 VOC 自动排查：基于 Hermes 的多 Agent 架构实践](ch07/010-voc-hermes-agent)
+- [005. Embabel](ch07/005-embabel)
+- [006. 电商 AI 操作系统崛起：从「工具人」到「All in One」+ 行业 KnowHow Skill 化 + 5 巨头 Headless 布局](ch07/006-ai-all-in-one-knowhow-skill-5-headless)
+- [007. Defense-as-Skill：把 Agent 运行时安全守卫做成可进化 Skill（SkillSonar / SCOPE-R）](ch07/007-defense-as-skill-agent-skill-skillsonar-scope-r)
+- [008. Agent、MCP、Skill、CLI、Model 一次讲透：老系统接入 AI 的概念地图与三条路径](ch07/008-agent-mcp-skill-cli-model-ai)
+- [009. 高德交易 VOC 自动排查：基于 Hermes 的多 Agent 架构实践](ch07/009-voc-hermes-agent)
+- [010. 你写的 Skill，及格了吗？](ch07/010-skill)
 - [011. SkillComposer: 生成式技能组合](ch07/011-skillcomposer)
 - [012. 微信读书官方skill与huashu-weread增强版](ch07/012-skill-huashu-weread)
 - [013. Securing AI Agents: AWS × Cisco AI Defense 给 MCP / A2A 加上企业级护栏](ch07/013-securing-ai-agents-aws-cisco-ai-defense-mcp-a2a)

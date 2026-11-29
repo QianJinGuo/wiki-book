@@ -11,8 +11,8 @@
 | Level | 含义 | 篇数 |
 |-------|------|------|
 | ⭐ 入门 | 零基础可读 | 1 |
-| ⭐⭐ 工程师 | 需编程基础 | 12 |
-| ⭐⭐⭐ 专家 | 需ML基础 | 106 |
+| ⭐⭐ 工程师 | 需编程基础 | 11 |
+| ⭐⭐⭐ 专家 | 需ML基础 | 107 |
 | ⭐⭐⭐⭐ 科学家 | 需研究背景 | 47 |
 | ⭐⭐⭐⭐⭐ 大师 | 前沿/哲学 | 18 |
 
@@ -40,7 +40,7 @@ Agent 在笔记本上跑得好不代表能在生产环境中跑得好。
 
 - [001. Cloudflare Turnstile requiring fingerprintable WebGL](ch11/001-cloudflare-turnstile-requiring-fingerprintable-webgl)
 
-### ⭐⭐ 工程师（12 篇）
+### ⭐⭐ 工程师（11 篇）
 
 - [002. Introducing Claude apps gateway for AWS](ch11/002-introducing-claude-apps-gateway-for-aws)
 - [003. Build an AI-powered AWS support companion with Amazon Bedrock AgentCore](ch11/003-build-an-ai-powered-aws-support-companion-with-amazon-bedroc)
@@ -52,39 +52,39 @@ Agent 在笔记本上跑得好不代表能在生产环境中跑得好。
 - [009. 将 AWS DevOps Agent 智能运维能力延伸到中国区](ch11/009-aws-devops-agent)
 - [010. 基于Strands SDK 构建的企业智能问数解决方案实践 | 亚马逊AWS官方博客](ch11/010-strands-sdk-aws)
 - [011. 使用Amazon EMR Serverless Storage简化运维节省成本 | 亚马逊AWS官方博客](ch11/011-amazon-emr-serverless-storage-aws)
-- [012. AI Agent 的迁移与现代化 — 使用 Amazon Bedrock AgentCore 将 OpenClaw 从单机改造为多租户 Serverless 架构 第六篇 | 亚马逊AWS官方博客](ch11/012-ai-agent-amazon-bedrock-agentcore-openclaw-serverl)
-- [013. 使用 Kiro 规范驱动开发加速数据质量建设 | 亚马逊AWS官方博客](ch11/013-kiro-aws)
+- [012. 使用 Kiro 规范驱动开发加速数据质量建设 | 亚马逊AWS官方博客](ch11/012-kiro-aws)
 
-### ⭐⭐⭐ 专家（106 篇）
+### ⭐⭐⭐ 专家（107 篇）
 
-- [014. Scaling Camera File Processing at Netflix](ch11/014-scaling-camera-file-processing-at-netflix)
-- [015. Dify集成Amazon Bedrock AgentCore Browser  实现更强大的信息获取和分析能力 | 亚马逊AWS官方博客](ch11/015-dify-amazon-bedrock-agentcore-browser-aws)
-- [016. 构建无服务器Kiro调度平台：用Kiro CLI + EventBridge + ECS Fargate实现定时AI任务](ch11/016-kiro-kiro-cli-eventbridge-ecs-fargate-ai)
-- [017. Amazon Quick ARNs: Cross-account migration and namespace permissions](ch11/017-amazon-quick-arns-cross-account-migration-and-namespace-per)
-- [018. LiteLLM 两度被投毒与 Higress 的 Wasm 沙箱防线：LLM 代理的爆炸半径设计](ch11/018-litellm-higress-wasm-llm)
-- [019. Netflix Switchboard → Lightbulb: 百万请求/秒 ML 模型路由架构演进](ch11/019-netflix-switchboard-lightbulb-ml)
-- [020. Netflix Metadata Service and Model Lifecycle Graph](ch11/020-netflix-metadata-service-and-model-lifecycle-graph)
-- [021. Evaluate your Amazon Nova Sonic voice agent at scale, no microphone required](ch11/021-evaluate-your-amazon-nova-sonic-voice-agent-at-scale-no-mic)
-- [022. AWS Glue 3.0 到 5.0 版本升级实践：中国区大规模 ETL 平台的迁移方法论](ch11/022-aws-glue-3-0-5-0-etl)
-- [023. 基于 Prowler 与 GenAI 构建金融行业智能合规中枢（Alt）](ch11/023-prowler-genai-alt)
-- [024. 如何保护 EC2 实例存储（Instance Store）数据不丢失：场景分析与自动化防护实践](ch11/024-ec2-instance-store)
-- [025. Higress Qwen3Guard Wasm 插件：把 AI 内容安全做进网关数据面](ch11/025-higress-qwen3guard-wasm-ai)
-- [026. 从手动到智能：用 Kiro CLI + OpenSearch MCP 让每个人都成为 OpenSearch 专家 | 亚马逊AWS官方博客](ch11/026-kiro-cli-opensearch-mcp-opensearch-aws)
-- [027. End-to-end encrypted ML inference with Amazon SageMaker AI and FHE](ch11/027-end-to-end-encrypted-ml-inference-with-amazon-sagemaker-ai-a)
-- [028. AWS 一周综述：Amazon Bedrock AgentCore 付款、适用于 AWS 的 Agent 工具套件等（2026 年 5 月 11 日）](ch11/028-aws-amazon-bedrock-agentcore-aws-agent-2026-5)
-- [029. Amazon Bedrock AgentCore 为部署可信人工智能代理增加了质量评估和策略控制 | 亚马逊AWS官方博客](ch11/029-amazon-bedrock-agentcore-aws)
-- [030. Skill 评测三层：触发、选择、执行完整度](ch11/030-skill)
-- [031. Netflix Nebula ArchRules: 跨越数千个 Java 仓库的 ArchUnit 规模化实践](ch11/031-netflix-nebula-archrules-java-archunit)
-- [032. TiDB Cloud — Agent-native 数据库与 Kimi K2.6 合作](ch11/032-tidb-cloud-agent-native-kimi-k2-6)
-- [033. OpenClaw + Amazon Bedrock + Amazon EKS 联动实践：打印机包装质检助手实战](ch11/033-openclaw-amazon-bedrock-amazon-eks)
-- [034. 基于 MIG 技术在 Amazon SageMaker HyperPod 上实现 GPU 虚拟化的最佳实践 | 亚马逊AWS官方博客](ch11/034-mig-amazon-sagemaker-hyperpod-gpu-aws)
-- [035. IBM Forward Deployed Units (FDU) AI 部署模型](ch11/035-ibm-forward-deployed-units-fdu-ai)
-- [036. Bedrock AgentCore 自定义代码评估器](ch11/036-bedrock-agentcore)
-- [037. 如何轻量化的在亚马逊云科技中国区安全使用 Transfer Family SFTP](ch11/037-transfer-family-sftp)
-- [038. Data modeling patterns for Amazon Quick Sight multi-dataset relationships](ch11/038-data-modeling-patterns-for-amazon-quick-sight-multi-dataset)
-- [039. 基于 Amazon EKS 和 Graviton 构建多租户 AI Agent 平台：OpenClaw on Kubernetes 实践 | 亚马逊AWS官方博客](ch11/039-amazon-eks-graviton-ai-agent-openclaw-on-kubernetes)
-- [040. From silos to service topology: why Netflix built a real-time architecture](ch11/040-from-silos-to-service-topology-why-netflix-built-a-real-tim)
-- [041. GitHub + AWS 多云转折：AI 编码激增 14B commits 压垮 GitHub，Microsoft 跨云买 AWS 容量](ch11/041-github-aws-ai-14b-commits-github-microsoft-aws)
+- [013. Scaling Camera File Processing at Netflix](ch11/013-scaling-camera-file-processing-at-netflix)
+- [014. Dify集成Amazon Bedrock AgentCore Browser  实现更强大的信息获取和分析能力 | 亚马逊AWS官方博客](ch11/014-dify-amazon-bedrock-agentcore-browser-aws)
+- [015. 构建无服务器Kiro调度平台：用Kiro CLI + EventBridge + ECS Fargate实现定时AI任务](ch11/015-kiro-kiro-cli-eventbridge-ecs-fargate-ai)
+- [016. Amazon Quick ARNs: Cross-account migration and namespace permissions](ch11/016-amazon-quick-arns-cross-account-migration-and-namespace-per)
+- [017. LiteLLM 两度被投毒与 Higress 的 Wasm 沙箱防线：LLM 代理的爆炸半径设计](ch11/017-litellm-higress-wasm-llm)
+- [018. Netflix Switchboard → Lightbulb: 百万请求/秒 ML 模型路由架构演进](ch11/018-netflix-switchboard-lightbulb-ml)
+- [019. Netflix Metadata Service and Model Lifecycle Graph](ch11/019-netflix-metadata-service-and-model-lifecycle-graph)
+- [020. Evaluate your Amazon Nova Sonic voice agent at scale, no microphone required](ch11/020-evaluate-your-amazon-nova-sonic-voice-agent-at-scale-no-mic)
+- [021. AWS Glue 3.0 到 5.0 版本升级实践：中国区大规模 ETL 平台的迁移方法论](ch11/021-aws-glue-3-0-5-0-etl)
+- [022. 基于 Prowler 与 GenAI 构建金融行业智能合规中枢（Alt）](ch11/022-prowler-genai-alt)
+- [023. 如何保护 EC2 实例存储（Instance Store）数据不丢失：场景分析与自动化防护实践](ch11/023-ec2-instance-store)
+- [024. Higress Qwen3Guard Wasm 插件：把 AI 内容安全做进网关数据面](ch11/024-higress-qwen3guard-wasm-ai)
+- [025. 从手动到智能：用 Kiro CLI + OpenSearch MCP 让每个人都成为 OpenSearch 专家 | 亚马逊AWS官方博客](ch11/025-kiro-cli-opensearch-mcp-opensearch-aws)
+- [026. End-to-end encrypted ML inference with Amazon SageMaker AI and FHE](ch11/026-end-to-end-encrypted-ml-inference-with-amazon-sagemaker-ai-a)
+- [027. AWS 一周综述：Amazon Bedrock AgentCore 付款、适用于 AWS 的 Agent 工具套件等（2026 年 5 月 11 日）](ch11/027-aws-amazon-bedrock-agentcore-aws-agent-2026-5)
+- [028. Amazon Bedrock AgentCore 为部署可信人工智能代理增加了质量评估和策略控制 | 亚马逊AWS官方博客](ch11/028-amazon-bedrock-agentcore-aws)
+- [029. Skill 评测三层：触发、选择、执行完整度](ch11/029-skill)
+- [030. Netflix Nebula ArchRules: 跨越数千个 Java 仓库的 ArchUnit 规模化实践](ch11/030-netflix-nebula-archrules-java-archunit)
+- [031. TiDB Cloud — Agent-native 数据库与 Kimi K2.6 合作](ch11/031-tidb-cloud-agent-native-kimi-k2-6)
+- [032. OpenClaw + Amazon Bedrock + Amazon EKS 联动实践：打印机包装质检助手实战](ch11/032-openclaw-amazon-bedrock-amazon-eks)
+- [033. 基于 MIG 技术在 Amazon SageMaker HyperPod 上实现 GPU 虚拟化的最佳实践 | 亚马逊AWS官方博客](ch11/033-mig-amazon-sagemaker-hyperpod-gpu-aws)
+- [034. IBM Forward Deployed Units (FDU) AI 部署模型](ch11/034-ibm-forward-deployed-units-fdu-ai)
+- [035. Bedrock AgentCore 自定义代码评估器](ch11/035-bedrock-agentcore)
+- [036. 如何轻量化的在亚马逊云科技中国区安全使用 Transfer Family SFTP](ch11/036-transfer-family-sftp)
+- [037. Data modeling patterns for Amazon Quick Sight multi-dataset relationships](ch11/037-data-modeling-patterns-for-amazon-quick-sight-multi-dataset)
+- [038. 基于 Amazon EKS 和 Graviton 构建多租户 AI Agent 平台：OpenClaw on Kubernetes 实践 | 亚马逊AWS官方博客](ch11/038-amazon-eks-graviton-ai-agent-openclaw-on-kubernetes)
+- [039. From silos to service topology: why Netflix built a real-time architecture](ch11/039-from-silos-to-service-topology-why-netflix-built-a-real-tim)
+- [040. GitHub + AWS 多云转折：AI 编码激增 14B commits 压垮 GitHub，Microsoft 跨云买 AWS 容量](ch11/040-github-aws-ai-14b-commits-github-microsoft-aws)
+- [041. AI Agent 的迁移与现代化 — 使用 Amazon Bedrock AgentCore 将 OpenClaw 从单机改造为多租户 Serverless 架构 第六篇 | 亚马逊AWS官方博客](ch11/041-ai-agent-amazon-bedrock-agentcore-openclaw-serverl)
 - [042. 当 OpenClaw 学会”团队记忆”：一个面向多客户服务的企业级共享记忆系统设计 | 亚马逊AWS官方博客](ch11/042-openclaw-aws)
 - [043. CI&amp;T基于 Amazon Bedrock AgentCore 与 OpenClaw 的企业级智能运维最佳实践 | 亚马逊AWS官方博客](ch11/043-ci-amp-t-amazon-bedrock-agentcore-openclaw-aws)
 - [044. Amazon Nova Lite Fine-Tuning: 高性价比的视觉检测模型微调案例与实践 | 亚马逊AWS官方博客](ch11/044-amazon-nova-lite-fine-tuning-aws)
@@ -227,11 +227,11 @@ Agent 在笔记本上跑得好不代表能在生产环境中跑得好。
 - [175. 在 Amazon EKS 上使用 NVIDIA GPU Operator 管理自定义 GPU 驱动与 CUDA 工作负载](ch11/175-amazon-eks-nvidia-gpu-operator-gpu-cuda)
 - [176. AWS FSx for Lustre + GPUDirect Storage + TurboQuant: Sharded LLM Model Loading](ch11/176-aws-fsx-for-lustre-gpudirect-storage-turboquant-sharded)
 - [177. AWS Network Firewall 审查 IDC-VPC 流量：VGW 架构 + BGP 路由传播实验](ch11/177-aws-network-firewall-idc-vpc-vgw-bgp)
-- [178. 在 Amazon EC2 GPU 实例上部署 NVIDIA NemoClaw — 以 Amazon Bedrock 作为推理后端的生产级参考架构](ch11/178-amazon-ec2-gpu-nvidia-nemoclaw-amazon-bedrock)
-- [179. LiteLLM WebSearch Interception 配置指南：让 Bedrock/Vertex/Azure 走代理 + 实时联网](ch11/179-litellm-websearch-interception-bedrock-vertex-azure)
-- [180. Mountpoint S3 vs S3 Files：EKS 上 S3 数据接入的两种方案实战对比](ch11/180-mountpoint-s3-vs-s3-files-eks-s3)
-- [181. Amazon Bedrock模型推理的Serverless异步架构 – 处理在线多模态高负载案例](ch11/181-amazon-bedrock-serverless)
-- [182. Amazon S3 Annotations：对象级丰富可查询元数据](ch11/182-amazon-s3-annotations)
+- [178. Amazon S3 Annotations：对象级丰富可查询元数据](ch11/178-amazon-s3-annotations)
+- [179. 在 Amazon EC2 GPU 实例上部署 NVIDIA NemoClaw — 以 Amazon Bedrock 作为推理后端的生产级参考架构](ch11/179-amazon-ec2-gpu-nvidia-nemoclaw-amazon-bedrock)
+- [180. LiteLLM WebSearch Interception 配置指南：让 Bedrock/Vertex/Azure 走代理 + 实时联网](ch11/180-litellm-websearch-interception-bedrock-vertex-azure)
+- [181. Mountpoint S3 vs S3 Files：EKS 上 S3 数据接入的两种方案实战对比](ch11/181-mountpoint-s3-vs-s3-files-eks-s3)
+- [182. Amazon Bedrock模型推理的Serverless异步架构 – 处理在线多模态高负载案例](ch11/182-amazon-bedrock-serverless)
 - [183. LiteLLM 生产级部署：AWS ECS/EKS 双方案 + Control Plane / Data Plane 分离多区域](ch11/183-litellm-aws-ecs-eks-control-plane-data-plane)
 - [184. AWS GRPO RLVR Sagemaker Math Reasoning](ch11/184-aws-grpo-rlvr-sagemaker-math-reasoning)
 
