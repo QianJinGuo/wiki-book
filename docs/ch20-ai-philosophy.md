@@ -50,9 +50,9 @@
 
 - [008. Harmony Harness：把 harness 自进化变成功能与安全的双目标搜索](ch20/008-harmony-harness-harness)
 - [009. Dario Amodei 2026 Policy on the AI Exponential](ch20/009-dario-amodei-2026-policy-on-the-ai-exponential)
-- [010. Multilingual AI](ch20/010-multilingual-ai)
-- [011. Token 经济学与 AI 效率](ch20/011-token-ai)
-- [012. Vibe Design ≠ Vibe Coding —— 资深设计师对 AI 前端工作流的哲学批判](ch20/012-vibe-design-vibe-coding-ai)
+- [010. Vibe Design ≠ Vibe Coding —— 资深设计师对 AI 前端工作流的哲学批判](ch20/010-vibe-design-vibe-coding-ai)
+- [011. Multilingual AI](ch20/011-multilingual-ai)
+- [012. Token 经济学与 AI 效率](ch20/012-token-ai)
 - [013. Reinforcement learning towards broadly and persistently beneficial models](ch20/013-reinforcement-learning-towards-broadly-and-persistently-bene)
 
 ### ⭐⭐⭐⭐⭐ 大师（2 篇）

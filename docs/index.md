@@ -68,9 +68,9 @@
 
 <p class="chapter-card__desc">理解大语言模型的内部机制：从 Token 到 Transformer，从预训练到推理</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:6.02%" title="⭐ 入门 · 30 篇"></i><i class="lv2" style="width:7.43%" title="⭐⭐ 工程师 · 37 篇"></i><i class="lv3" style="width:54.42%" title="⭐⭐⭐ 专家 · 271 篇"></i><i class="lv4" style="width:22.09%" title="⭐⭐⭐⭐ 科学家 · 110 篇"></i><i class="lv5" style="width:10.04%" title="⭐⭐⭐⭐⭐ 大师 · 50 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:6.02%" title="⭐ 入门 · 30 篇"></i><i class="lv2" style="width:7.23%" title="⭐⭐ 工程师 · 36 篇"></i><i class="lv3" style="width:54.62%" title="⭐⭐⭐ 专家 · 272 篇"></i><i class="lv4" style="width:22.09%" title="⭐⭐⭐⭐ 科学家 · 110 篇"></i><i class="lv5" style="width:10.04%" title="⭐⭐⭐⭐⭐ 大师 · 50 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 30 · ⭐⭐ 37 · ⭐⭐⭐ 271 · ⭐⭐⭐⭐ 110 · ⭐⭐⭐⭐⭐ 50</div>
+<div class="chapter-card__legend">⭐ 30 · ⭐⭐ 36 · ⭐⭐⭐ 272 · ⭐⭐⭐⭐ 110 · ⭐⭐⭐⭐⭐ 50</div>
 
 <ul class="chapter-card__samples">
 
@@ -155,9 +155,9 @@
 
 <p class="chapter-card__desc">什么是 Agent？从 ReAct 到 Agentic Engineering 的范式跃迁</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.68%" title="⭐ 入门 · 7 篇"></i><i class="lv2" style="width:6.25%" title="⭐⭐ 工程师 · 26 篇"></i><i class="lv3" style="width:43.99%" title="⭐⭐⭐ 专家 · 183 篇"></i><i class="lv4" style="width:32.45%" title="⭐⭐⭐⭐ 科学家 · 135 篇"></i><i class="lv5" style="width:15.62%" title="⭐⭐⭐⭐⭐ 大师 · 65 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.68%" title="⭐ 入门 · 7 篇"></i><i class="lv2" style="width:6.25%" title="⭐⭐ 工程师 · 26 篇"></i><i class="lv3" style="width:43.51%" title="⭐⭐⭐ 专家 · 181 篇"></i><i class="lv4" style="width:32.93%" title="⭐⭐⭐⭐ 科学家 · 137 篇"></i><i class="lv5" style="width:15.62%" title="⭐⭐⭐⭐⭐ 大师 · 65 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 7 · ⭐⭐ 26 · ⭐⭐⭐ 183 · ⭐⭐⭐⭐ 135 · ⭐⭐⭐⭐⭐ 65</div>
+<div class="chapter-card__legend">⭐ 7 · ⭐⭐ 26 · ⭐⭐⭐ 181 · ⭐⭐⭐⭐ 137 · ⭐⭐⭐⭐⭐ 65</div>
 
 <ul class="chapter-card__samples">
 
@@ -181,9 +181,9 @@
 
 <p class="chapter-card__desc">给 Agent 装上骨架：Loop、Workflow、Dynamic Orchestration</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:4.39%" title="⭐ 入门 · 5 篇"></i><i class="lv2" style="width:7.89%" title="⭐⭐ 工程师 · 9 篇"></i><i class="lv3" style="width:32.46%" title="⭐⭐⭐ 专家 · 37 篇"></i><i class="lv4" style="width:35.09%" title="⭐⭐⭐⭐ 科学家 · 40 篇"></i><i class="lv5" style="width:20.18%" title="⭐⭐⭐⭐⭐ 大师 · 23 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:4.39%" title="⭐ 入门 · 5 篇"></i><i class="lv2" style="width:7.02%" title="⭐⭐ 工程师 · 8 篇"></i><i class="lv3" style="width:33.33%" title="⭐⭐⭐ 专家 · 38 篇"></i><i class="lv4" style="width:35.09%" title="⭐⭐⭐⭐ 科学家 · 40 篇"></i><i class="lv5" style="width:20.18%" title="⭐⭐⭐⭐⭐ 大师 · 23 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 5 · ⭐⭐ 9 · ⭐⭐⭐ 37 · ⭐⭐⭐⭐ 40 · ⭐⭐⭐⭐⭐ 23</div>
+<div class="chapter-card__legend">⭐ 5 · ⭐⭐ 8 · ⭐⭐⭐ 38 · ⭐⭐⭐⭐ 40 · ⭐⭐⭐⭐⭐ 23</div>
 
 <ul class="chapter-card__samples">
 
@@ -346,9 +346,9 @@
 
 <p class="chapter-card__desc">Agent 上生产：Bedrock AgentCore、沙箱、多租户</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.54%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:5.98%" title="⭐⭐ 工程师 · 11 篇"></i><i class="lv3" style="width:58.15%" title="⭐⭐⭐ 专家 · 107 篇"></i><i class="lv4" style="width:25.54%" title="⭐⭐⭐⭐ 科学家 · 47 篇"></i><i class="lv5" style="width:9.78%" title="⭐⭐⭐⭐⭐ 大师 · 18 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.54%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:4.89%" title="⭐⭐ 工程师 · 9 篇"></i><i class="lv3" style="width:59.24%" title="⭐⭐⭐ 专家 · 109 篇"></i><i class="lv4" style="width:25.54%" title="⭐⭐⭐⭐ 科学家 · 47 篇"></i><i class="lv5" style="width:9.78%" title="⭐⭐⭐⭐⭐ 大师 · 18 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 11 · ⭐⭐⭐ 107 · ⭐⭐⭐⭐ 47 · ⭐⭐⭐⭐⭐ 18</div>
+<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 9 · ⭐⭐⭐ 109 · ⭐⭐⭐⭐ 47 · ⭐⭐⭐⭐⭐ 18</div>
 
 <ul class="chapter-card__samples">
 
@@ -372,9 +372,9 @@
 
 <p class="chapter-card__desc">Agent 权限越大，安全责任越重：凭据、审计、合规</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.69%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:6.78%" title="⭐⭐ 工程师 · 4 篇"></i><i class="lv3" style="width:49.15%" title="⭐⭐⭐ 专家 · 29 篇"></i><i class="lv4" style="width:33.90%" title="⭐⭐⭐⭐ 科学家 · 20 篇"></i><i class="lv5" style="width:8.47%" title="⭐⭐⭐⭐⭐ 大师 · 5 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.69%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:6.78%" title="⭐⭐ 工程师 · 4 篇"></i><i class="lv3" style="width:49.15%" title="⭐⭐⭐ 专家 · 29 篇"></i><i class="lv4" style="width:32.20%" title="⭐⭐⭐⭐ 科学家 · 19 篇"></i><i class="lv5" style="width:10.17%" title="⭐⭐⭐⭐⭐ 大师 · 6 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 4 · ⭐⭐⭐ 29 · ⭐⭐⭐⭐ 20 · ⭐⭐⭐⭐⭐ 5</div>
+<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 4 · ⭐⭐⭐ 29 · ⭐⭐⭐⭐ 19 · ⭐⭐⭐⭐⭐ 6</div>
 
 <ul class="chapter-card__samples">
 
@@ -485,9 +485,9 @@
 
 <p class="chapter-card__desc">让模型跑得更快：投机解码、MoE、PD 分离、量化</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:5.88%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:47.06%" title="⭐⭐⭐ 专家 · 8 篇"></i><i class="lv4" style="width:29.41%" title="⭐⭐⭐⭐ 科学家 · 5 篇"></i><i class="lv5" style="width:17.65%" title="⭐⭐⭐⭐⭐ 大师 · 3 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:5.88%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:41.18%" title="⭐⭐⭐ 专家 · 7 篇"></i><i class="lv4" style="width:35.29%" title="⭐⭐⭐⭐ 科学家 · 6 篇"></i><i class="lv5" style="width:17.65%" title="⭐⭐⭐⭐⭐ 大师 · 3 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 1 · ⭐⭐⭐ 8 · ⭐⭐⭐⭐ 5 · ⭐⭐⭐⭐⭐ 3</div>
+<div class="chapter-card__legend">⭐⭐ 1 · ⭐⭐⭐ 7 · ⭐⭐⭐⭐ 6 · ⭐⭐⭐⭐⭐ 3</div>
 
 <ul class="chapter-card__samples">
 
@@ -619,6 +619,6 @@
 </div>
 </section>
 
-<footer class="home-map__foot">📊 全书收录 1,780 篇编撰条目 · 20 章 · 5 篇 · 开源 · 每日更新<span>最近同步：2026-11-30</span></footer>
+<footer class="home-map__foot">📊 全书收录 1,780 篇编撰条目 · 20 章 · 5 篇 · 开源 · 每日更新<span>最近同步：2026-12-01</span></footer>
 
 </div>

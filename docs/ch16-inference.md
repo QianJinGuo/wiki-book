@@ -11,8 +11,8 @@
 | Level | 含义 | 篇数 |
 |-------|------|------|
 | ⭐⭐ 工程师 | 需编程基础 | 1 |
-| ⭐⭐⭐ 专家 | 需ML基础 | 8 |
-| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 5 |
+| ⭐⭐⭐ 专家 | 需ML基础 | 7 |
+| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 6 |
 | ⭐⭐⭐⭐⭐ 大师 | 前沿/哲学 | 3 |
 
 ---
@@ -39,19 +39,19 @@
 
 - [001. Pytorch in Kernel Recsys Optimization](ch16/001-pytorch-in-kernel-recsys-optimization)
 
-### ⭐⭐⭐ 专家（8 篇）
+### ⭐⭐⭐ 专家（7 篇）
 
 - [002. 淘小蜜分流模型：把四分类做成候选 logits 选择（Jev 与 System One 的生产对照）](ch16/002-logits-jev-system-one)
 - [003. GLM-5 Scaling 痛点与推理优化](ch16/003-glm-5-scaling)
-- [004. 线性注意力到 KDA：固定状态如何演进，以及它在 vLLM 里怎么跑](ch16/004-kda-vllm)
-- [005. Profiling in PyTorch (Part 2): From nn.Linear to a Fused MLP](ch16/005-profiling-in-pytorch-part-2-from-nn-linear-to-a-fused-mlp)
-- [006. vLLM V0→V1 迁移中的 logprob 差异修复](ch16/006-vllm-v0-v1-logprob)
-- [007. SGLang](ch16/007-sglang)
-- [008. 从 Chroma 换成 Qdrant，我踩了 100 万向量的坑](ch16/008-chroma-qdrant-100)
-- [009. How to Calculate the Inference Efficiency Ratio](ch16/009-how-to-calculate-the-inference-efficiency-ratio)
+- [004. Profiling in PyTorch (Part 2): From nn.Linear to a Fused MLP](ch16/004-profiling-in-pytorch-part-2-from-nn-linear-to-a-fused-mlp)
+- [005. vLLM V0→V1 迁移中的 logprob 差异修复](ch16/005-vllm-v0-v1-logprob)
+- [006. SGLang](ch16/006-sglang)
+- [007. 从 Chroma 换成 Qdrant，我踩了 100 万向量的坑](ch16/007-chroma-qdrant-100)
+- [008. How to Calculate the Inference Efficiency Ratio](ch16/008-how-to-calculate-the-inference-efficiency-ratio)
 
-### ⭐⭐⭐⭐ 科学家（5 篇）
+### ⭐⭐⭐⭐ 科学家（6 篇）
 
+- [009. 线性注意力到 KDA：固定状态如何演进，以及它在 vLLM 里怎么跑](ch16/009-kda-vllm)
 - [010. Apple Siri 私有推理（Private Inference）不私有：三个对抗者都不受加密学保护](ch16/010-apple-siri-private-inference)
 - [011. EAGLE-3 投机解码与 USP 长序列训练优化](ch16/011-eagle-3-usp)
 - [012. LLM 推理流水线完整解析：Prefill-Decode 双阶段模型](ch16/012-llm-prefill-decode)

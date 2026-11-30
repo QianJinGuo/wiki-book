@@ -13,8 +13,8 @@
 | ⭐ 入门 | 零基础可读 | 1 |
 | ⭐⭐ 工程师 | 需编程基础 | 4 |
 | ⭐⭐⭐ 专家 | 需ML基础 | 29 |
-| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 20 |
-| ⭐⭐⭐⭐⭐ 大师 | 前沿/哲学 | 5 |
+| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 19 |
+| ⭐⭐⭐⭐⭐ 大师 | 前沿/哲学 | 6 |
 
 ---
 
@@ -79,7 +79,7 @@ AI Agent 正在获得越来越多的权限——执行代码、访问数据库�
 - [033. GitHub Breached — Employee Device Hack Led to Exfiltration](ch12/033-github-breached-employee-device-hack-led-to-exfiltration)
 - [034. AI phishing attacks are on the rise — Are you prepared? | Bitwarden](ch12/034-ai-phishing-attacks-are-on-the-rise-are-you-prepared-bi)
 
-### ⭐⭐⭐⭐ 科学家（20 篇）
+### ⭐⭐⭐⭐ 科学家（19 篇）
 
 - [035. Mythos finds a curl vulnerability](ch12/035-mythos-finds-a-curl-vulnerability)
 - [036. 飞来汇借助 AWS Security Agent 构建跨境支付应用的智能安全防线](ch12/036-aws-security-agent)
@@ -100,14 +100,14 @@ AI Agent 正在获得越来越多的权限——执行代码、访问数据库�
 - [051. A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens](ch12/051-a-0-click-exploit-chain-for-the-pixel-10-when-a-door-closes)
 - [052. From SSH to REST: A Security-Driven Modernization of Slack's EMR Data Pipelines](ch12/052-from-ssh-to-rest-a-security-driven-modernization-of-slack-s)
 - [053. bagel — Fleet 级 Secret Scanning 守护开发工作站](ch12/053-bagel-fleet-secret-scanning)
-- [054. GlassWASM: WebAssembly Malware Found in Trojanized Open VSX Extensions](ch12/054-glasswasm-webassembly-malware-found-in-trojanized-open-vsx)
 
-### ⭐⭐⭐⭐⭐ 大师（5 篇）
+### ⭐⭐⭐⭐⭐ 大师（6 篇）
 
-- [055. Hermes Agent v0.14.0 核心架构与快速上手](ch12/055-hermes-agent-v0-14-0)
-- [056. Bleeding Llama：Ollama 未授权内存泄漏漏洞](ch12/056-bleeding-llama-ollama)
-- [057. SHub Reaper: macOS Stealer Spoofs Apple, Google, and Microsoft in a Single Attack Chain](ch12/057-shub-reaper-macos-stealer-spoofs-apple-google-and-microso)
-- [058. How an image could compromise your](ch12/058-how-an-image-could-compromise-your)
+- [054. Hermes Agent v0.14.0 核心架构与快速上手](ch12/054-hermes-agent-v0-14-0)
+- [055. Bleeding Llama：Ollama 未授权内存泄漏漏洞](ch12/055-bleeding-llama-ollama)
+- [056. SHub Reaper: macOS Stealer Spoofs Apple, Google, and Microsoft in a Single Attack Chain](ch12/056-shub-reaper-macos-stealer-spoofs-apple-google-and-microso)
+- [057. How an image could compromise your](ch12/057-how-an-image-could-compromise-your)
+- [058. GlassWASM: WebAssembly Malware Found in Trojanized Open VSX Extensions](ch12/058-glasswasm-webassembly-malware-found-in-trojanized-open-vsx)
 - [059. Securing AI Agents and Machine Identities](ch12/059-securing-ai-agents-and-machine-identities)
 
 
