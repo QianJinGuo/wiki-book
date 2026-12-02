@@ -11,8 +11,8 @@
 | Level | 含义 | 篇数 |
 |-------|------|------|
 | ⭐⭐ 工程师 | 需编程基础 | 1 |
-| ⭐⭐⭐ 专家 | 需ML基础 | 16 |
-| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 3 |
+| ⭐⭐⭐ 专家 | 需ML基础 | 15 |
+| ⭐⭐⭐⭐ 科学家 | 需研究背景 | 4 |
 
 ---
 
@@ -38,7 +38,7 @@
 
 - [001. SunFinance: Textract+Claude准确率90.8%的ID提取方案](ch17/001-sunfinance-textract-claude-90-8-id)
 
-### ⭐⭐⭐ 专家（16 篇）
+### ⭐⭐⭐ 专家（15 篇）
 
 - [002. Gemma 4 12B：Google 多模态本地模型 —— 扔掉编码器](ch17/002-gemma-4-12b-google)
 - [003. Pixelle-Video — 阿里国际 AIDC 开源的全自动视频生成 pipeline 装配工](ch17/003-pixelle-video-aidc-pipeline)
@@ -53,14 +53,14 @@
 - [012. Netflix 可控 AI 视频编辑：Vera 与 VOID 模型](ch17/012-netflix-ai-vera-void)
 - [013. Moebius: 0.2B Lightweight Image Inpainting with 10B-Level Performance](ch17/013-moebius-0-2b-lightweight-image-inpainting-with-10b-level-pe)
 - [014. MolmoMotion：语言引导的 3D 运动预测模型](ch17/014-molmomotion-3d)
-- [015. FLAT: Feedforward Latent Triangle Splatting](ch17/015-flat-feedforward-latent-triangle-splatting)
-- [016. PersonaVLM — 长期个性化多模态大模型](ch17/016-personavlm)
-- [017. Multimodal AI for Searchable Aerial Imagery at Scale](ch17/017-multimodal-ai-for-searchable-aerial-imagery-at-scale)
+- [015. PersonaVLM — 长期个性化多模态大模型](ch17/015-personavlm)
+- [016. Multimodal AI for Searchable Aerial Imagery at Scale](ch17/016-multimodal-ai-for-searchable-aerial-imagery-at-scale)
 
-### ⭐⭐⭐⭐ 科学家（3 篇）
+### ⭐⭐⭐⭐ 科学家（4 篇）
 
-- [018. Xiaomi Dasheng — 通用声音基座模型 5 阶段工程实践](ch17/018-xiaomi-dasheng-5)
-- [019. Normalizing Trajectory Models](ch17/019-normalizing-trajectory-models)
+- [017. Xiaomi Dasheng — 通用声音基座模型 5 阶段工程实践](ch17/017-xiaomi-dasheng-5)
+- [018. Normalizing Trajectory Models](ch17/018-normalizing-trajectory-models)
+- [019. FLAT: Feedforward Latent Triangle Splatting](ch17/019-flat-feedforward-latent-triangle-splatting)
 - [020. 豆包 Seed 2.0 Lite — Agent 前置多模态感官层](ch17/020-seed-2-0-lite-agent)
 
 

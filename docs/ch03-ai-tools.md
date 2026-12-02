@@ -10,8 +10,8 @@
 
 | Level | 含义 | 篇数 |
 |-------|------|------|
-| ⭐⭐ 工程师 | 需编程基础 | 6 |
-| ⭐⭐⭐ 专家 | 需ML基础 | 36 |
+| ⭐⭐ 工程师 | 需编程基础 | 5 |
+| ⭐⭐⭐ 专家 | 需ML基础 | 37 |
 | ⭐⭐⭐⭐ 科学家 | 需研究背景 | 14 |
 | ⭐⭐⭐⭐⭐ 大师 | 前沿/哲学 | 6 |
 
@@ -35,38 +35,38 @@ AI 工具正在重新定义"开发者工具"的边界。
 
 ## 本章内容
 
-### ⭐⭐ 工程师（6 篇）
+### ⭐⭐ 工程师（5 篇）
 
 - [001. 别为了用龙虾而用龙虾一个技术管理者折腾三周唯一留下的场景却是这个](ch03/001-page-001)
 - [002. MiniMax M2.7：开启模型的自我进化](ch03/002-minimax-m2-7)
-- [003. Nvidia Cut Checkpoint Costs Nvcomp](ch03/003-nvidia-cut-checkpoint-costs-nvcomp)
-- [004. Localmaxxing：局部最优陷阱](ch03/004-localmaxxing)
-- [005. 03—AI Skill 测试用例设计完整指南：8 种类型 + 断言自检，覆盖率从 40% 到 90%](ch03/005-03-ai-skill-8-40-90)
-- [006. A History of IDEs at Google](ch03/006-a-history-of-ides-at-google)
+- [003. Localmaxxing：局部最优陷阱](ch03/003-localmaxxing)
+- [004. 03—AI Skill 测试用例设计完整指南：8 种类型 + 断言自检，覆盖率从 40% 到 90%](ch03/004-03-ai-skill-8-40-90)
+- [005. A History of IDEs at Google](ch03/005-a-history-of-ides-at-google)
 
-### ⭐⭐⭐ 专家（36 篇）
+### ⭐⭐⭐ 专家（37 篇）
 
-- [007. NVIDIA GPU Kernel 翻译：Cute / Python / Julia](ch03/007-nvidia-gpu-kernel-cute-python-julia)
-- [008. Agent 时代的生产力悖论：协作成为新瓶颈](ch03/008-agent)
-- [009. 快手电商智能补贴：大模型保覆盖、小模型保效果、Agent 保效率](ch03/009-agent)
-- [010. The Interface Is No Longer the Product](ch03/010-the-interface-is-no-longer-the-product)
-- [011. Choosing to Stay Human](ch03/011-choosing-to-stay-human)
-- [012. How a Mid-tier Enterprise SaaS Provider Automates Cloud Support](ch03/012-how-a-mid-tier-enterprise-saas-provider-automates-cloud-supp)
-- [013. Harness Engineering 详解：如何将 AI Coding 率提升至 90%](ch03/013-harness-engineering-ai-coding-90)
-- [014. Figma Make, Now on Your Local Code: Closing the Design-to-Code Loop](ch03/014-figma-make-now-on-your-local-code-closing-the-design-to-co)
-- [015. Bedrock AgentCore 多租户 Agent 构建实践](ch03/015-bedrock-agentcore-agent)
-- [016. 如何把经验装到Skills](ch03/016-skills)
-- [017. Edge AI Networking — Wi-Fi 7/8 Convergence Analysis](ch03/017-edge-ai-networking-wi-fi-7-8-convergence-analysis)
-- [018. Real-Time Personalisation at Scale: How Zepto Understands What You Want, Right Now](ch03/018-real-time-personalisation-at-scale-how-zepto-understands-wh)
-- [019. AI Native 回忆录：稳定性前端 S1 实践复盘](ch03/019-ai-native-s1)
-- [020. 5 Years and $5M Later: Inventing a New Programming Language for Web Development Was a Mistake (Wasp 复盘)](ch03/020-5-years-and-5m-later-inventing-a-new-programming-language)
-- [021. What the design-to-code loop unlocks](ch03/021-what-the-design-to-code-loop-unlocks)
-- [022. Enterprise AI Agent Development Tools (n8n Report 2026)](ch03/022-enterprise-ai-agent-development-tools-n8n-report-2026)
-- [023. SkillsUI](ch03/023-skillsui)
-- [024. Against \"Brain Damage\](ch03/024-against-brain-damage)
-- [025. IC work is the new career flex](ch03/025-ic-work-is-the-new-career-flex)
-- [026. Data Projects](ch03/026-data-projects)
-- [027. Obsidian + Claude Code 完整集成指南：五种知识管理策略](ch03/027-obsidian-claude-code)
+- [006. NVIDIA GPU Kernel 翻译：Cute / Python / Julia](ch03/006-nvidia-gpu-kernel-cute-python-julia)
+- [007. Agent 时代的生产力悖论：协作成为新瓶颈](ch03/007-agent)
+- [008. 快手电商智能补贴：大模型保覆盖、小模型保效果、Agent 保效率](ch03/008-agent)
+- [009. The Interface Is No Longer the Product](ch03/009-the-interface-is-no-longer-the-product)
+- [010. Choosing to Stay Human](ch03/010-choosing-to-stay-human)
+- [011. How a Mid-tier Enterprise SaaS Provider Automates Cloud Support](ch03/011-how-a-mid-tier-enterprise-saas-provider-automates-cloud-supp)
+- [012. Harness Engineering 详解：如何将 AI Coding 率提升至 90%](ch03/012-harness-engineering-ai-coding-90)
+- [013. Figma Make, Now on Your Local Code: Closing the Design-to-Code Loop](ch03/013-figma-make-now-on-your-local-code-closing-the-design-to-co)
+- [014. Bedrock AgentCore 多租户 Agent 构建实践](ch03/014-bedrock-agentcore-agent)
+- [015. 如何把经验装到Skills](ch03/015-skills)
+- [016. Edge AI Networking — Wi-Fi 7/8 Convergence Analysis](ch03/016-edge-ai-networking-wi-fi-7-8-convergence-analysis)
+- [017. Real-Time Personalisation at Scale: How Zepto Understands What You Want, Right Now](ch03/017-real-time-personalisation-at-scale-how-zepto-understands-wh)
+- [018. AI Native 回忆录：稳定性前端 S1 实践复盘](ch03/018-ai-native-s1)
+- [019. 5 Years and $5M Later: Inventing a New Programming Language for Web Development Was a Mistake (Wasp 复盘)](ch03/019-5-years-and-5m-later-inventing-a-new-programming-language)
+- [020. What the design-to-code loop unlocks](ch03/020-what-the-design-to-code-loop-unlocks)
+- [021. Enterprise AI Agent Development Tools (n8n Report 2026)](ch03/021-enterprise-ai-agent-development-tools-n8n-report-2026)
+- [022. SkillsUI](ch03/022-skillsui)
+- [023. Against \"Brain Damage\](ch03/023-against-brain-damage)
+- [024. IC work is the new career flex](ch03/024-ic-work-is-the-new-career-flex)
+- [025. Data Projects](ch03/025-data-projects)
+- [026. Obsidian + Claude Code 完整集成指南：五种知识管理策略](ch03/026-obsidian-claude-code)
+- [027. Nvidia Cut Checkpoint Costs Nvcomp](ch03/027-nvidia-cut-checkpoint-costs-nvcomp)
 - [028. 龙虾装上了，可以用来干啥？分享下我的 OpenClaw 多智能体团队搭建经验！](ch03/028-openclaw)
 - [029. Claude Code 实践：token 效率提高 71.5 倍的工作流](ch03/029-claude-code-token-71-5)
 - [030. Foundation Model Building Blocks](ch03/030-foundation-model-building-blocks)

@@ -22,11 +22,11 @@
 
   <div class="home-stats">
 
-    <div class="home-stats__item"><span class="home-stats__num">1,783</span><span class="home-stats__label">编撰条目</span></div>
+    <div class="home-stats__item"><span class="home-stats__num">1,788</span><span class="home-stats__label">编撰条目</span></div>
 
     <div class="home-stats__item"><span class="home-stats__num">20 章 · 5 篇</span><span class="home-stats__label">全书结构</span></div>
 
-    <div class="home-stats__item"><span class="home-stats__num">4,757</span><span class="home-stats__label">一手原文</span></div>
+    <div class="home-stats__item"><span class="home-stats__num">4,815</span><span class="home-stats__label">一手原文</span></div>
 
     <div class="home-stats__item"><span class="home-stats__num">★ × 5</span><span class="home-stats__label">难度分级</span></div>
 
@@ -42,11 +42,11 @@
 
 <nav class="home-parts" aria-label="全书五篇导览">
 
-<a class="home-part" href="#part-1"><span class="home-part__no">第一篇</span><span class="home-part__name">入门篇</span><span class="home-part__pos">从零理解 AI</span><span class="home-part__count">590 篇 · 3 章</span></a>
+<a class="home-part" href="#part-1"><span class="home-part__no">第一篇</span><span class="home-part__name">入门篇</span><span class="home-part__pos">从零理解 AI</span><span class="home-part__count">591 篇 · 3 章</span></a>
 
-<a class="home-part" href="#part-2"><span class="home-part__no">第二篇</span><span class="home-part__name">工程师篇</span><span class="home-part__pos">构建 AI 应用</span><span class="home-part__count">805 篇 · 7 章</span></a>
+<a class="home-part" href="#part-2"><span class="home-part__no">第二篇</span><span class="home-part__name">工程师篇</span><span class="home-part__pos">构建 AI 应用</span><span class="home-part__count">808 篇 · 7 章</span></a>
 
-<a class="home-part" href="#part-3"><span class="home-part__no">第三篇</span><span class="home-part__name">专家篇</span><span class="home-part__pos">深入系统架构</span><span class="home-part__count">287 篇 · 4 章</span></a>
+<a class="home-part" href="#part-3"><span class="home-part__no">第三篇</span><span class="home-part__name">专家篇</span><span class="home-part__pos">深入系统架构</span><span class="home-part__count">288 篇 · 4 章</span></a>
 
 <a class="home-part" href="#part-4"><span class="home-part__no">第四篇</span><span class="home-part__name">科学家篇</span><span class="home-part__pos">研究与创新</span><span class="home-part__count">71 篇 · 4 章</span></a>
 
@@ -62,15 +62,15 @@
 
 <article class="chapter-card">
 
-<div class="chapter-card__head"><span class="chapter-card__no">Ch01</span><span class="chapter-card__count">498 篇</span></div>
+<div class="chapter-card__head"><span class="chapter-card__no">Ch01</span><span class="chapter-card__count">499 篇</span></div>
 
 <h3 class="chapter-card__title"><a href="ch01-ai-basics.html">AI 与 LLM 基础</a></h3>
 
 <p class="chapter-card__desc">理解大语言模型的内部机制：从 Token 到 Transformer，从预训练到推理</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:6.02%" title="⭐ 入门 · 30 篇"></i><i class="lv2" style="width:7.23%" title="⭐⭐ 工程师 · 36 篇"></i><i class="lv3" style="width:54.82%" title="⭐⭐⭐ 专家 · 273 篇"></i><i class="lv4" style="width:21.89%" title="⭐⭐⭐⭐ 科学家 · 109 篇"></i><i class="lv5" style="width:10.04%" title="⭐⭐⭐⭐⭐ 大师 · 50 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:6.21%" title="⭐ 入门 · 31 篇"></i><i class="lv2" style="width:7.21%" title="⭐⭐ 工程师 · 36 篇"></i><i class="lv3" style="width:54.71%" title="⭐⭐⭐ 专家 · 273 篇"></i><i class="lv4" style="width:21.84%" title="⭐⭐⭐⭐ 科学家 · 109 篇"></i><i class="lv5" style="width:10.02%" title="⭐⭐⭐⭐⭐ 大师 · 50 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 30 · ⭐⭐ 36 · ⭐⭐⭐ 273 · ⭐⭐⭐⭐ 109 · ⭐⭐⭐⭐⭐ 50</div>
+<div class="chapter-card__legend">⭐ 31 · ⭐⭐ 36 · ⭐⭐⭐ 273 · ⭐⭐⭐⭐ 109 · ⭐⭐⭐⭐⭐ 50</div>
 
 <ul class="chapter-card__samples">
 
@@ -82,7 +82,7 @@
 
 </ul>
 
-<a class="chapter-card__more" href="ch01-ai-basics.html">进入章节 · 共 498 篇<span class="arrow" aria-hidden="true"> →</span></a>
+<a class="chapter-card__more" href="ch01-ai-basics.html">进入章节 · 共 499 篇<span class="arrow" aria-hidden="true"> →</span></a>
 
 </article>
 
@@ -120,9 +120,9 @@
 
 <p class="chapter-card__desc">2024-2026 AI 工具生态：从 IDE 到 Agent 平台</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:9.68%" title="⭐⭐ 工程师 · 6 篇"></i><i class="lv3" style="width:58.06%" title="⭐⭐⭐ 专家 · 36 篇"></i><i class="lv4" style="width:22.58%" title="⭐⭐⭐⭐ 科学家 · 14 篇"></i><i class="lv5" style="width:9.68%" title="⭐⭐⭐⭐⭐ 大师 · 6 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:8.06%" title="⭐⭐ 工程师 · 5 篇"></i><i class="lv3" style="width:59.68%" title="⭐⭐⭐ 专家 · 37 篇"></i><i class="lv4" style="width:22.58%" title="⭐⭐⭐⭐ 科学家 · 14 篇"></i><i class="lv5" style="width:9.68%" title="⭐⭐⭐⭐⭐ 大师 · 6 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 6 · ⭐⭐⭐ 36 · ⭐⭐⭐⭐ 14 · ⭐⭐⭐⭐⭐ 6</div>
+<div class="chapter-card__legend">⭐⭐ 5 · ⭐⭐⭐ 37 · ⭐⭐⭐⭐ 14 · ⭐⭐⭐⭐⭐ 6</div>
 
 <ul class="chapter-card__samples">
 
@@ -130,7 +130,7 @@
 
 <li><span class="stars">⭐⭐</span><span class="sample-title">MiniMax M2.7：开启模型的自我进化</span></li>
 
-<li><span class="stars">⭐⭐</span><span class="sample-title">Nvidia Cut Checkpoint Costs Nvcomp</span></li>
+<li><span class="stars">⭐⭐</span><span class="sample-title">Localmaxxing：局部最优陷阱</span></li>
 
 </ul>
 
@@ -155,9 +155,9 @@
 
 <p class="chapter-card__desc">什么是 Agent？从 ReAct 到 Agentic Engineering 的范式跃迁</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.68%" title="⭐ 入门 · 7 篇"></i><i class="lv2" style="width:6.24%" title="⭐⭐ 工程师 · 26 篇"></i><i class="lv3" style="width:43.65%" title="⭐⭐⭐ 专家 · 182 篇"></i><i class="lv4" style="width:32.85%" title="⭐⭐⭐⭐ 科学家 · 137 篇"></i><i class="lv5" style="width:15.59%" title="⭐⭐⭐⭐⭐ 大师 · 65 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:1.68%" title="⭐ 入门 · 7 篇"></i><i class="lv2" style="width:6.00%" title="⭐⭐ 工程师 · 25 篇"></i><i class="lv3" style="width:43.88%" title="⭐⭐⭐ 专家 · 183 篇"></i><i class="lv4" style="width:32.85%" title="⭐⭐⭐⭐ 科学家 · 137 篇"></i><i class="lv5" style="width:15.59%" title="⭐⭐⭐⭐⭐ 大师 · 65 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 7 · ⭐⭐ 26 · ⭐⭐⭐ 182 · ⭐⭐⭐⭐ 137 · ⭐⭐⭐⭐⭐ 65</div>
+<div class="chapter-card__legend">⭐ 7 · ⭐⭐ 25 · ⭐⭐⭐ 183 · ⭐⭐⭐⭐ 137 · ⭐⭐⭐⭐⭐ 65</div>
 
 <ul class="chapter-card__samples">
 
@@ -201,27 +201,27 @@
 
 <article class="chapter-card">
 
-<div class="chapter-card__head"><span class="chapter-card__no">Ch06</span><span class="chapter-card__count">44 篇</span></div>
+<div class="chapter-card__head"><span class="chapter-card__no">Ch06</span><span class="chapter-card__count">45 篇</span></div>
 
 <h3 class="chapter-card__title"><a href="ch06-memory.html">记忆与上下文管理</a></h3>
 
 <p class="chapter-card__desc">Agent 的大脑：短期/长期/工作记忆的分层架构</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:4.55%" title="⭐⭐ 工程师 · 2 篇"></i><i class="lv3" style="width:36.36%" title="⭐⭐⭐ 专家 · 16 篇"></i><i class="lv4" style="width:34.09%" title="⭐⭐⭐⭐ 科学家 · 15 篇"></i><i class="lv5" style="width:25.00%" title="⭐⭐⭐⭐⭐ 大师 · 11 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:2.22%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:4.44%" title="⭐⭐ 工程师 · 2 篇"></i><i class="lv3" style="width:35.56%" title="⭐⭐⭐ 专家 · 16 篇"></i><i class="lv4" style="width:33.33%" title="⭐⭐⭐⭐ 科学家 · 15 篇"></i><i class="lv5" style="width:24.44%" title="⭐⭐⭐⭐⭐ 大师 · 11 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 2 · ⭐⭐⭐ 16 · ⭐⭐⭐⭐ 15 · ⭐⭐⭐⭐⭐ 11</div>
+<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 2 · ⭐⭐⭐ 16 · ⭐⭐⭐⭐ 15 · ⭐⭐⭐⭐⭐ 11</div>
 
 <ul class="chapter-card__samples">
+
+<li><span class="stars">⭐</span><span class="sample-title">Octop Memory：五环节可配置记忆库与&#x27;库提供原子能力、宿主决定产品策略&#x27;边界</span></li>
 
 <li><span class="stars">⭐⭐</span><span class="sample-title">ChatGPT默认模型大升级，GPT-5.5 Instant正式上线：新增记忆来源功能</span></li>
 
 <li><span class="stars">⭐⭐</span><span class="sample-title">OpenChronicle：把AI记忆变成可复用的基础设施</span></li>
 
-<li><span class="stars">⭐⭐⭐</span><span class="sample-title">从 Claude Code 记忆系统看四层 Agent 记忆方案，一个比一个夯</span></li>
-
 </ul>
 
-<a class="chapter-card__more" href="ch06-memory.html">进入章节 · 共 44 篇<span class="arrow" aria-hidden="true"> →</span></a>
+<a class="chapter-card__more" href="ch06-memory.html">进入章节 · 共 45 篇<span class="arrow" aria-hidden="true"> →</span></a>
 
 </article>
 
@@ -253,15 +253,15 @@
 
 <article class="chapter-card">
 
-<div class="chapter-card__head"><span class="chapter-card__no">Ch08</span><span class="chapter-card__count">28 篇</span></div>
+<div class="chapter-card__head"><span class="chapter-card__no">Ch08</span><span class="chapter-card__count">30 篇</span></div>
 
 <h3 class="chapter-card__title"><a href="ch08-multi-agent.html">多 Agent 协作</a></h3>
 
 <p class="chapter-card__desc">从单兵到团队：编排、通信、治理</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:7.14%" title="⭐ 入门 · 2 篇"></i><i class="lv2" style="width:3.57%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:42.86%" title="⭐⭐⭐ 专家 · 12 篇"></i><i class="lv4" style="width:39.29%" title="⭐⭐⭐⭐ 科学家 · 11 篇"></i><i class="lv5" style="width:7.14%" title="⭐⭐⭐⭐⭐ 大师 · 2 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:13.33%" title="⭐ 入门 · 4 篇"></i><i class="lv2" style="width:3.33%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:40.00%" title="⭐⭐⭐ 专家 · 12 篇"></i><i class="lv4" style="width:36.67%" title="⭐⭐⭐⭐ 科学家 · 11 篇"></i><i class="lv5" style="width:6.67%" title="⭐⭐⭐⭐⭐ 大师 · 2 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 2 · ⭐⭐ 1 · ⭐⭐⭐ 12 · ⭐⭐⭐⭐ 11 · ⭐⭐⭐⭐⭐ 2</div>
+<div class="chapter-card__legend">⭐ 4 · ⭐⭐ 1 · ⭐⭐⭐ 12 · ⭐⭐⭐⭐ 11 · ⭐⭐⭐⭐⭐ 2</div>
 
 <ul class="chapter-card__samples">
 
@@ -269,11 +269,11 @@
 
 <li><span class="stars">⭐</span><span class="sample-title">构建基于多智能体架构的深度思考交易系统</span></li>
 
-<li><span class="stars">⭐⭐</span><span class="sample-title">微软 Agent Framework 全栈指南（Python）</span></li>
+<li><span class="stars">⭐</span><span class="sample-title">端到端业务需求专家 Agent：四层架构与项目记忆→长期 wiki 的结项蒸馏闭环</span></li>
 
 </ul>
 
-<a class="chapter-card__more" href="ch08-multi-agent.html">进入章节 · 共 28 篇<span class="arrow" aria-hidden="true"> →</span></a>
+<a class="chapter-card__more" href="ch08-multi-agent.html">进入章节 · 共 30 篇<span class="arrow" aria-hidden="true"> →</span></a>
 
 </article>
 
@@ -311,9 +311,9 @@
 
 <p class="chapter-card__desc">让 Agent 拥有外部知识：从向量检索到知识图谱</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:8.33%" title="⭐⭐ 工程师 · 2 篇"></i><i class="lv3" style="width:37.50%" title="⭐⭐⭐ 专家 · 9 篇"></i><i class="lv4" style="width:45.83%" title="⭐⭐⭐⭐ 科学家 · 11 篇"></i><i class="lv5" style="width:8.33%" title="⭐⭐⭐⭐⭐ 大师 · 2 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:8.33%" title="⭐⭐ 工程师 · 2 篇"></i><i class="lv3" style="width:41.67%" title="⭐⭐⭐ 专家 · 10 篇"></i><i class="lv4" style="width:41.67%" title="⭐⭐⭐⭐ 科学家 · 10 篇"></i><i class="lv5" style="width:8.33%" title="⭐⭐⭐⭐⭐ 大师 · 2 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 2 · ⭐⭐⭐ 9 · ⭐⭐⭐⭐ 11 · ⭐⭐⭐⭐⭐ 2</div>
+<div class="chapter-card__legend">⭐⭐ 2 · ⭐⭐⭐ 10 · ⭐⭐⭐⭐ 10 · ⭐⭐⭐⭐⭐ 2</div>
 
 <ul class="chapter-card__samples">
 
@@ -418,27 +418,27 @@
 
 <article class="chapter-card">
 
-<div class="chapter-card__head"><span class="chapter-card__no">Ch14</span><span class="chapter-card__count">28 篇</span></div>
+<div class="chapter-card__head"><span class="chapter-card__no">Ch14</span><span class="chapter-card__count">29 篇</span></div>
 
 <h3 class="chapter-card__title"><a href="ch14-data.html">数据工程</a></h3>
 
 <p class="chapter-card__desc">AI 的燃料：实时入湖、流处理、数据质量</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:3.57%" title="⭐ 入门 · 1 篇"></i><i class="lv2" style="width:3.57%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:60.71%" title="⭐⭐⭐ 专家 · 17 篇"></i><i class="lv4" style="width:25.00%" title="⭐⭐⭐⭐ 科学家 · 7 篇"></i><i class="lv5" style="width:7.14%" title="⭐⭐⭐⭐⭐ 大师 · 2 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:6.90%" title="⭐ 入门 · 2 篇"></i><i class="lv2" style="width:3.45%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:58.62%" title="⭐⭐⭐ 专家 · 17 篇"></i><i class="lv4" style="width:24.14%" title="⭐⭐⭐⭐ 科学家 · 7 篇"></i><i class="lv5" style="width:6.90%" title="⭐⭐⭐⭐⭐ 大师 · 2 篇"></i></div>
 
-<div class="chapter-card__legend">⭐ 1 · ⭐⭐ 1 · ⭐⭐⭐ 17 · ⭐⭐⭐⭐ 7 · ⭐⭐⭐⭐⭐ 2</div>
+<div class="chapter-card__legend">⭐ 2 · ⭐⭐ 1 · ⭐⭐⭐ 17 · ⭐⭐⭐⭐ 7 · ⭐⭐⭐⭐⭐ 2</div>
 
 <ul class="chapter-card__samples">
 
 <li><span class="stars">⭐</span><span class="sample-title">Amazon Quick: Accelerating the path from enterprise data to AI-powered decisions</span></li>
 
-<li><span class="stars">⭐⭐</span><span class="sample-title">构建 AI 时代的知识底座：直播数据 LLM Wiki 实践</span></li>
+<li><span class="stars">⭐</span><span class="sample-title">淘宝语义层 Semantic+DSL2SQL+Agent-SuperData：数据研发的取数分析基座与 Agent 阵列</span></li>
 
-<li><span class="stars">⭐⭐⭐</span><span class="sample-title">ai 驱动的大数据工程 从平台驱动到 aidlc 的范式迁移</span></li>
+<li><span class="stars">⭐⭐</span><span class="sample-title">构建 AI 时代的知识底座：直播数据 LLM Wiki 实践</span></li>
 
 </ul>
 
-<a class="chapter-card__more" href="ch14-data.html">进入章节 · 共 28 篇<span class="arrow" aria-hidden="true"> →</span></a>
+<a class="chapter-card__more" href="ch14-data.html">进入章节 · 共 29 篇<span class="arrow" aria-hidden="true"> →</span></a>
 
 </article>
 
@@ -511,9 +511,9 @@
 
 <p class="chapter-card__desc">Agent 的眼睛和耳朵：视觉、语音、视频理解与生成</p>
 
-<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:5.00%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:80.00%" title="⭐⭐⭐ 专家 · 16 篇"></i><i class="lv4" style="width:15.00%" title="⭐⭐⭐⭐ 科学家 · 3 篇"></i><i class="lv5" style="width:0.00%" title="⭐⭐⭐⭐⭐ 大师 · 0 篇"></i></div>
+<div class="lvbar" aria-hidden="true"><i class="lv1" style="width:0.00%" title="⭐ 入门 · 0 篇"></i><i class="lv2" style="width:5.00%" title="⭐⭐ 工程师 · 1 篇"></i><i class="lv3" style="width:75.00%" title="⭐⭐⭐ 专家 · 15 篇"></i><i class="lv4" style="width:20.00%" title="⭐⭐⭐⭐ 科学家 · 4 篇"></i><i class="lv5" style="width:0.00%" title="⭐⭐⭐⭐⭐ 大师 · 0 篇"></i></div>
 
-<div class="chapter-card__legend">⭐⭐ 1 · ⭐⭐⭐ 16 · ⭐⭐⭐⭐ 3</div>
+<div class="chapter-card__legend">⭐⭐ 1 · ⭐⭐⭐ 15 · ⭐⭐⭐⭐ 4</div>
 
 <ul class="chapter-card__samples">
 
@@ -619,6 +619,6 @@
 </div>
 </section>
 
-<footer class="home-map__foot">📊 全书收录 1,783 篇编撰条目 · 20 章 · 5 篇 · 开源 · 每日更新<span>最近同步：2026-12-02</span></footer>
+<footer class="home-map__foot">📊 全书收录 1,788 篇编撰条目 · 20 章 · 5 篇 · 开源 · 每日更新<span>最近同步：2026-12-03</span></footer>
 
 </div>
